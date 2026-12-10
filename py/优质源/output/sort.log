@@ -1,601 +1,1085 @@
-测速日志 2026-12-10 03:58:25
-[2026-12-10 03:58:28] ✅ 测速成功: http://122.136.195.178:8085/hls/13/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.42s
-[2026-12-10 03:58:28] ✅ 测速成功: http://82.157.146.229:8900/play/608807423
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.67s
-[2026-12-10 03:58:28] ✅ 测速成功: http://82.157.146.229:8900/play/624878356
-   速度: 5428.45KB/s | 数据量: 7.3KB | 总耗时: 0.68s
-[2026-12-10 03:58:30] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.75s
-[2026-12-10 03:58:30] ✅ 测速成功: http://124.165.188.116:7788/608807423
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 2.23s
-[2026-12-10 03:58:30] ✅ 测速成功: http://116.52.173.117:1234/673168256
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.55s
-[2026-12-10 03:58:30] ✅ 测速成功: http://117.146.74.202:1234/608807423
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.23s
-[2026-12-10 03:58:30] ✅ 测速成功: http://114.228.118.207:7788/624878356
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.24s
-[2026-12-10 03:58:30] ✅ 测速成功: http://124.165.188.116:7788/624878356
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 2.24s
-[2026-12-10 03:58:30] ✅ 测速成功: http://116.52.173.117:1234/624878356
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.25s
-[2026-12-10 03:58:30] ✅ 测速成功: http://47.103.64.145:8014/608807423
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.87s
-[2026-12-10 03:58:30] ✅ 测速成功: http://116.52.173.117:1234/608807423
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.62s
-[2026-12-10 03:58:30] ✅ 测速成功: http://114.228.118.207:7788/608807423
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.44s
-[2026-12-10 03:58:30] ✅ 测速成功: http://82.157.146.229:8900/play/673168256
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.40s
-[2026-12-10 03:58:30] ✅ 测速成功: http://36.110.54.118:866/hls/1/index.m3u8
-   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.36s
-[2026-12-10 03:58:30] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.45s
-[2026-12-10 03:58:31] ✅ 测速成功: http://82.157.146.229:8900/play/608807420
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.39s
-[2026-12-10 03:58:31] ✅ 测速成功: http://124.165.188.116:7788/673168256
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.45s
-[2026-12-10 03:58:31] ✅ 测速成功: http://114.228.118.207:7788/608807420
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.23s
-[2026-12-10 03:58:31] ✅ 测速成功: http://82.157.146.229:8900/play/631780532
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.43s
-[2026-12-10 03:58:31] ✅ 测速成功: http://114.228.118.207:7788/673168256
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.44s
-[2026-12-10 03:58:31] ✅ 测速成功: http://47.103.64.145:8014/673168256
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.47s
-[2026-12-10 03:58:31] ✅ 测速成功: http://116.52.173.117:1234/608807420
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.27s
-[2026-12-10 03:58:32] ✅ 测速成功: http://47.103.64.145:8014/608807420
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.49s
-[2026-12-10 03:58:32] ✅ 测速成功: http://124.165.188.116:7788/608807420
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.44s
-[2026-12-10 03:58:32] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.53s
-[2026-12-10 03:58:32] ✅ 测速成功: http://117.146.74.202:1234/608807420
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.59s
-[2026-12-10 03:58:32] ✅ 测速成功: http://112.27.145.212:9902/tsfile/live/1502_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 433.59KB/s | 数据量: 0.4KB | 总耗时: 0.45s
-[2026-12-10 03:58:32] ✅ 测速成功: http://117.146.74.202:1234/673168256
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.29s
-[2026-12-10 03:58:32] ✅ 测速成功: http://124.165.188.116:7788/631780532
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.45s
-[2026-12-10 03:58:33] ✅ 测速成功: http://114.228.118.207:7788/631780532
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.27s
-[2026-12-10 03:58:33] ✅ 测速成功: http://82.157.146.229:8900/play/624878271
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.65s
-[2026-12-10 03:58:33] ✅ 测速成功: http://47.103.64.145:8014/631780532
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.34s
-[2026-12-10 03:58:33] ✅ 测速成功: http://116.52.173.117:1234/631780532
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.27s
-[2026-12-10 03:58:33] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv2
-   速度: 1041.99KB/s | 数据量: 1.0KB | 总耗时: 1.26s
-[2026-12-10 03:58:33] ✅ 测速成功: http://117.146.74.202:1234/631780532
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-12-10 03:58:33] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.40s
-[2026-12-10 03:58:33] ✅ 测速成功: http://113.26.251.182:8009/hls/3/index.m3u8
-   速度: 244.14KB/s | 数据量: 0.2KB | 总耗时: 0.37s
-[2026-12-10 03:58:33] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.53s
-[2026-12-10 03:58:33] ✅ 测速成功: http://124.165.188.116:7788/624878271
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.44s
-[2026-12-10 03:58:34] ✅ 测速成功: http://116.52.173.117:1234/624878271
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.20s
-[2026-12-10 03:58:34] ✅ 测速成功: http://47.103.64.145:8014/624878271
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.50s
-[2026-12-10 03:58:34] ✅ 测速成功: http://114.228.118.207:7788/624878271
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.52s
-[2026-12-10 03:58:34] ✅ 测速成功: http://82.157.146.229:8900/play/608807416
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.51s
-[2026-12-10 03:58:34] ✅ 测速成功: http://114.228.118.207:7788/608807416
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.28s
-[2026-12-10 03:58:34] ✅ 测速成功: http://114.228.118.207:7788/608807419
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.24s
-[2026-12-10 03:58:34] ✅ 测速成功: http://124.165.188.116:7788/608807419
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.36s
-[2026-12-10 03:58:34] ✅ 测速成功: http://124.165.188.116:7788/631780421
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.46s
-[2026-12-10 03:58:34] ✅ 测速成功: http://47.103.64.145:8014/631780421
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.37s
-[2026-12-10 03:58:34] ✅ 测速成功: http://114.228.118.207:7788/631780421
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.23s
-[2026-12-10 03:58:35] ✅ 测速成功: http://82.157.146.229:8900/play/631780421
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.58s
-[2026-12-10 03:58:35] ✅ 测速成功: http://82.157.146.229:8900/play/608807419
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.68s
-[2026-12-10 03:58:35] ✅ 测速成功: http://47.103.64.145:8014/608807419
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.32s
-[2026-12-10 03:58:35] ✅ 测速成功: http://116.52.173.117:1234/631780421
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.41s
-[2026-12-10 03:58:35] ✅ 测速成功: http://47.103.64.145:8014/608807416
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.42s
-[2026-12-10 03:58:35] ✅ 测速成功: http://124.165.188.116:7788/608807416
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.27s
-[2026-12-10 03:58:35] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv4
-   速度: 1042.97KB/s | 数据量: 1.0KB | 总耗时: 1.12s
-[2026-12-10 03:58:36] ✅ 测速成功: http://117.146.74.202:1234/608807419
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.37s
-[2026-12-10 03:58:36] ✅ 测速成功: http://114.228.118.207:7788/641886773
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.26s
-[2026-12-10 03:58:36] ✅ 测速成功: http://124.165.188.116:7788/641886773
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.41s
-[2026-12-10 03:58:36] ✅ 测速成功: http://117.146.74.202:1234/641886773
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-12-10 03:58:36] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv5p
-   速度: 719.73KB/s | 数据量: 0.7KB | 总耗时: 0.94s
-[2026-12-10 03:58:36] ✅ 测速成功: http://82.157.146.229:8900/play/624878396
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.38s
-[2026-12-10 03:58:36] ✅ 测速成功: http://116.52.173.117:1234/641886773
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.38s
-[2026-12-10 03:58:37] ✅ 测速成功: http://47.103.64.145:8014/641886773
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.32s
-[2026-12-10 03:58:37] ✅ 测速成功: http://113.26.251.182:8009/hls/7/index.m3u8
-   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 0.37s
-[2026-12-10 03:58:37] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.49s
-[2026-12-10 03:58:37] ✅ 测速成功: http://114.228.118.207:7788/624878396
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.18s
-[2026-12-10 03:58:37] ✅ 测速成功: http://82.157.146.229:8900/play/673168121
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.52s
-[2026-12-10 03:58:37] ✅ 测速成功: http://47.103.64.145:8014/624878396
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.29s
-[2026-12-10 03:58:37] ✅ 测速成功: http://117.146.74.202:1234/624878396
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.53s
-[2026-12-10 03:58:37] ✅ 测速成功: http://222.89.19.83:808/hls/7/index.m3u8
-   速度: 230.47KB/s | 数据量: 0.2KB | 总耗时: 0.38s
-[2026-12-10 03:58:37] ✅ 测速成功: http://122.136.195.178:8085/hls/7/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-12-10 03:58:37] ✅ 测速成功: http://124.165.188.116:7788/624878396
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.41s
-[2026-12-10 03:58:38] ✅ 测速成功: http://116.52.173.117:1234/673168121
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.23s
-[2026-12-10 03:58:38] ✅ 测速成功: http://114.228.118.207:7788/673168121
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.26s
-[2026-12-10 03:58:38] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv7
-   速度: 1041.99KB/s | 数据量: 1.0KB | 总耗时: 1.06s
-[2026-12-10 03:58:38] ✅ 测速成功: http://124.165.188.116:7788/673168121
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.53s
-[2026-12-10 03:58:38] ✅ 测速成功: http://117.146.74.202:1234/673168121
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.60s
-[2026-12-10 03:58:38] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.68s
-[2026-12-10 03:58:38] ✅ 测速成功: http://124.165.188.116:7788/673168140
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.43s
-[2026-12-10 03:58:38] ✅ 测速成功: http://114.228.118.207:7788/673168140
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-12-10 03:58:39] ✅ 测速成功: http://116.52.173.117:1234/673168140
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.42s
-[2026-12-10 03:58:39] ✅ 测速成功: http://82.157.146.229:8900/play/624878405
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.37s
-[2026-12-10 03:58:39] ✅ 测速成功: http://47.103.64.145:8014/673168140
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-12-10 03:58:39] ✅ 测速成功: http://113.26.251.182:8009/hls/10/index.m3u8
-   速度: 244.14KB/s | 数据量: 0.2KB | 总耗时: 0.38s
-[2026-12-10 03:58:39] ✅ 测速成功: http://36.110.54.118:866/hls/10/index.m3u8
-   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.40s
-[2026-12-10 03:58:39] ✅ 测速成功: http://124.165.188.116:7788/624878405
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.29s
-[2026-12-10 03:58:39] ✅ 测速成功: http://47.103.64.145:8014/624878405
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.45s
-[2026-12-10 03:58:40] ✅ 测速成功: http://82.157.146.229:8900/play/673168185
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.54s
-[2026-12-10 03:58:40] ✅ 测速成功: http://114.228.118.207:7788/624878405
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-12-10 03:58:40] ✅ 测速成功: http://117.146.74.202:1234/624878405
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-12-10 03:58:40] ✅ 测速成功: http://116.52.173.117:1234/624878405
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.25s
-[2026-12-10 03:58:40] ✅ 测速成功: http://222.89.19.83:808/hls/12/index.m3u8
-   速度: 230.47KB/s | 数据量: 0.2KB | 总耗时: 0.40s
-[2026-12-10 03:58:40] ✅ 测速成功: http://116.52.173.117:1234/673168185
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-12-10 03:58:40] ✅ 测速成功: http://183.223.157.123:85/tsfile/live/0012_1.m3u8?key=txiptv
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.48s
-[2026-12-10 03:58:40] ✅ 测速成功: http://124.165.188.116:7788/673168185
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.48s
-[2026-12-10 03:58:40] ✅ 测速成功: http://117.146.74.202:1234/673168185
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.41s
-[2026-12-10 03:58:40] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv12
-   速度: 1047.85KB/s | 数据量: 1.0KB | 总耗时: 0.83s
-[2026-12-10 03:58:41] ✅ 测速成功: http://114.228.118.207:7788/673168185
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.46s
-[2026-12-10 03:58:41] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv16
-   速度: 382.81KB/s | 数据量: 0.4KB | 总耗时: 0.84s
-[2026-12-10 03:58:41] ✅ 测速成功: http://47.103.64.145:8014/673168185
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.41s
-[2026-12-10 03:58:41] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.45s
-[2026-12-10 03:58:41] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.84s
-[2026-12-10 03:58:41] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.07s
-[2026-12-10 03:58:41] ✅ 测速成功: http://124.165.188.116:7788/641886683
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.27s
-[2026-12-10 03:58:41] ✅ 测速成功: http://47.103.64.145:8014/641886683
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.32s
-[2026-12-10 03:58:41] ✅ 测速成功: http://82.157.146.229:8900/play/667987558
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.51s
-[2026-12-10 03:58:42] ✅ 测速成功: http://82.157.146.229:8900/play/624878440
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.54s
-[2026-12-10 03:58:42] ✅ 测速成功: http://124.165.188.116:7788/667987558
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.30s
-[2026-12-10 03:58:42] ✅ 测速成功: http://114.228.118.207:7788/667987558
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.21s
-[2026-12-10 03:58:42] ✅ 测速成功: http://117.146.74.202:1234/667987558
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-12-10 03:58:42] ✅ 测速成功: http://61.143.43.2:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.38s
-[2026-12-10 03:58:42] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.45s
-[2026-12-10 03:58:42] ✅ 测速成功: http://47.103.64.145:8014/667987558
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.34s
-[2026-12-10 03:58:42] ✅ 测速成功: http://116.52.173.117:1234/667987558
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-12-10 03:58:43] ✅ 测速成功: http://47.103.64.145:8014/624878440
+测速日志 2026-12-10 21:02:21
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.159:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.159:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d7db110>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.116:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.116:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d85e520>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.115:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.115:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488b90>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.241:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.241:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d6f46e0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.158:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.158:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d7dbb10>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.242:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.242:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d85de00>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.189:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.189:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488cb0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.117:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.117:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86b530>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.243:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.243:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488ef0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:26] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.235:8000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.235:8000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86b0b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.129:8008
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.129:8008 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488830>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.60:8084
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.60:8084 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488050>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.172:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.172:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489010>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.105:8092
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.105:8092 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488950>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.173:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.173:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489250>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.174:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.174:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489eb0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.130:8004
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.130:8004 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489c70>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.61:8104
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.61:8104 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a0f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.175:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.175:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d99f2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:29] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.62:8112
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.62:8112 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86b1d0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.63:8116
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.63:8116 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4895b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.64:8124
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.64:8124 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489910>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.152:8120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.152:8120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4896d0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.124:8128
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.124:8128 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a210>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.153:8136
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.153:8136 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a450>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.65:8132
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.65:8132 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489490>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.151:8144
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.151:8144 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86bbf0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.184:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.184:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489130>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.132:8012
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.132:8012 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a7b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:32] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.136:8032
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.136:8032 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489370>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.135:8028
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.135:8028 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488710>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.137:8036
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.137:8036 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489a30>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.142:8048
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.142:8048 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d99f2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.134:8020
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.134:8020 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b0b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.122:8160
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.122:8160 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a690>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.211:8064
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.211:8064 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86b530>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.141:1234
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.141:1234 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4883b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.210:8056
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.210:8056 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ad50>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.209:8052
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.209:8052 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4896d0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:35] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.148:8072
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.148:8072 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ab10>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.138:8044
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.138:8044 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b410>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.240:8172
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.240:8172 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a0f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.45:8304
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.45:8304 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ae70>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.156:8148
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.156:8148 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.149:8076
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.149:8076 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489c70>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.123:8164
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.123:8164 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489250>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.133:8016
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.133:8016 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489010>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.26:8108
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.26:8108 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a570>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.29:8288
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.29:8288 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ac30>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:38] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.46:8124
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.46:8124 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d99f2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.42:8172
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.42:8172 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489d90>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.39:8300
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.39:8300 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4897f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.43:8176
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.43:8176 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b0b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.49:8188
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.49:8188 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488050>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.47:8164
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.47:8164 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488dd0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.27:8128
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.27:8128 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488830>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.48:8160
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.48:8160 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489fd0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.41:8140
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.41:8140 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b650>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.44:8184
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.44:8184 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86bd10>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:41] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.155:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.155:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489a30>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.143:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.143:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ab10>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.236:2000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.236:2000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ad50>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.144:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.144:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489370>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.249:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.249:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4896d0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.95:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.95:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86bbf0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.250:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.250:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d99f2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.238:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.238:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48af90>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.100:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.100:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86b530>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.102:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.102:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489130>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:44] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.213:4220
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.213:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a7b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.214:4220
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.214:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4895b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.217:4220
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.217:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a570>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.216:4220
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.216:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489490>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.57:8152
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.57:8152 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.218:4220
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.218:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86b0b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.219:4220
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.219:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489250>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.220:4220
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.220:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488050>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.54:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.54:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489d90>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.215:4220
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.215:4220 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489910>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:47] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.56:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.56:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a450>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.188:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.188:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d99f2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.221:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.221:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a330>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.163:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.163:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ae70>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.96:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.96:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b530>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.154:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.154:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489130>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.187:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.187:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b890>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.164:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.164:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ac30>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.94:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.94:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a8d0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.58:8156
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.58:8156 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489c70>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:51] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.165:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.165:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489010>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.91:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.91:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a0f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.92:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.92:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86bbf0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.93:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.93:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a9f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.74:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.74:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48bbf0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.194:9020
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.194:9020 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d99f2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.195:9024
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.195:9024 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4896d0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.68:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.68:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ab10>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.67:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.67:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489370>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.90:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.90:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b530>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:54] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.196:9012
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.196:9012 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ae70>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.51:9252
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.51:9252 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48af90>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.69:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.69:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489a30>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.75:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.75:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86b0b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.199:9000
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.199:9000 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488710>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.80:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.80:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b410>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.147:9268
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.147:9268 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488050>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.71:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.71:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b9b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.76:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.76:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4897f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.77:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.77:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17c4043b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:02:57] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.85:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.85:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488b90>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.87:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.87:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48bd10>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.83:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.83:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d99f2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.81:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.81:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488290>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.78:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.78:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d86b1d0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.52:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.52:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48af90>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.193:8012
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.193:8012 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489370>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.86:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.86:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b0b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.79:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.79:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48bbf0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.73:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.73:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a0f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:00] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.72:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.72:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489010>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.89:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.89:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d488ef0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.84:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.84:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48a9f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.70:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.70:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d489d90>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.82:4120
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.82:4120 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d4896d0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.125:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.125:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48ad50>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.126:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.126:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17c404830>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.152:9128
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.152:9128 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ac30>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:03] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.127:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.127:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d99f2f0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://123.118.55.97:8686/rtp/239.3.1.128:8001
+   错误: HTTPConnectionPool(host='123.118.55.97', port=8686): Max retries exceeded with url: /rtp/239.3.1.128:8001 (Caused by ConnectTimeoutError(<HTTPConnection(host='123.118.55.97', port=8686) at 0x78c17d48b0b0>, 'Connection to 123.118.55.97 timed out. (connect timeout=3.05)')) | 域名: 123.118.55.97
+[2026-12-10 21:03:03] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.235:9792
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.235:9792 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ab10>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.153:9136
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.153:9136 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b410>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.236:9800
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.236:9800 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488b90>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.237:9808
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.237:9808 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b2f0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.16:8040
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.16:8040 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a7b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.154:9144
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.154:9144 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a450>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.238:9816
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.238:9816 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d4897f0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.208:9576
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.208:9576 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48af90>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.209:9584
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.209:9584 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48bad0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.156:9160
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.156:9160 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489c70>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:06] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.210:9592
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.210:9592 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a570>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.162:9208
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.162:9208 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a690>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.161:9200
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.161:9200 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488b90>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.211:9600
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.211:9600 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d99f2f0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.159:9184
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.159:9184 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489910>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.164:9224
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.164:9224 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d4895b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.165:9232
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.165:9232 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488cb0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.166:9240
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.166:9240 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489370>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.169:9264
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.169:9264 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ac30>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.168:9256
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.168:9256 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b9b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:09] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.170:9272
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.170:9272 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488050>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.217:9648
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.217:9648 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48bd10>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.225:9712
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.225:9712 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a210>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.221:9680
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.221:9680 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488290>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.94:8012
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.94:8012 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ad50>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.224:9704
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.224:9704 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ae70>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.227:9728
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.227:9728 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b890>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.93:8004
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.93:8004 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b1d0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.240:9820
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.240:9820 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d86bbf0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.222:9688
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.222:9688 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d4896d0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:12] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.223:9696
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.223:9696 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d86b0b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.218:9656
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.218:9656 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488ef0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.219:9664
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.219:9664 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a9f0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.220:9672
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.220:9672 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489370>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.216:9640
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.216:9640 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488950>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.226:9720
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.226:9720 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488cb0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.143:9056
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.143:9056 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d4895b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.144:9064
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.144:9064 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d86bd10>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.145:9072
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.145:9072 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b410>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.146:9080
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.146:9080 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a8d0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:15] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.147:9088
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.147:9088 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488050>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.148:9096
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.148:9096 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b9b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.149:9104
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.149:9104 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b0b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.188:9416
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.188:9416 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489eb0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.150:9112
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.150:9112 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17c404b90>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.151:9120
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.151:9120 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488dd0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.174:9304
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.174:9304 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489490>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.173:9296
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.173:9296 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d86b0b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.175:9312
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.175:9312 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a690>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.176:9320
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.176:9320 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b770>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:18] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.177:9328
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.177:9328 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489370>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.178:9336
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.178:9336 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489b50>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.180:9352
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.180:9352 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b890>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.231:9760
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.231:9760 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489fd0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.172:9288
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.172:9288 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48bad0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.179:9344
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.179:9344 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a570>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.58:8376
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.58:8376 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a210>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.54:8344
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.54:8344 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d86b1d0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.52:8328
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.52:8328 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ad50>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.212:9608
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.212:9608 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489a30>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:21] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.194:9464
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.194:9464 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17c4043b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.193:9456
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.193:9456 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489c70>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.183:9376
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.183:9376 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d86b0b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.83:8576
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.83:8576 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ac30>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.81:8560
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.81:8560 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ab10>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.84:8584
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.84:8584 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488290>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.77:8528
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.77:8528 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a690>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.76:8520
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.76:8520 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b770>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.78:8536
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.78:8536 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488b90>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.182:9368
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.182:9368 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d4896d0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:24] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.110:8792
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.110:8792 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b0b0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.115:8832
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.115:8832 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488050>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.97:8688
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.97:8688 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d86bbf0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.181:9360
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.181:9360 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488950>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.103:8736
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.103:8736 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48bd10>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.99:8704
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.99:8704 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b1d0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.185:9392
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.185:9392 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d488dd0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.191:9440
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.191:9440 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17c404290>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.186:9400
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.186:9400 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d99f2f0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.192:9448
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.192:9448 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489490>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:27] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.189:9424
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.189:9424 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a9f0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.197:9488
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.197:9488 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ae70>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.196:9480
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.196:9480 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a8d0>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.201:9520
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.201:9520 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489c70>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.202:9528
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.202:9528 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d489910>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.204:9544
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.204:9544 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b890>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.203:9536
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.203:9536 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ad50>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.206:9560
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.206:9560 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48b770>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.205:9552
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.205:9552 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a570>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.229:9744
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.229:9744 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48a690>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:30] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.232:9772
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.232:9772 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17c404b90>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:31] ✅ 测速成功: http://122.136.195.178:8085/hls/8/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:03:31] ✅ 测速成功: https://dash2.antik.sk/live/test_cctv_tizen/playlist.m3u8
+   速度: 416.02KB/s | 数据量: 0.4KB | 总耗时: 0.56s
+[2026-12-10 21:03:31] ✅ 测速成功: http://122.136.195.178:8085/hls/13/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:03:33] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.233:9776
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.233:9776 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17d48ac30>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:33] ❌ 测速失败: http://171.119.204.48:6000/rtp/226.0.2.234:9784
+   错误: HTTPConnectionPool(host='171.119.204.48', port=6000): Max retries exceeded with url: /rtp/226.0.2.234:9784 (Caused by ConnectTimeoutError(<HTTPConnection(host='171.119.204.48', port=6000) at 0x78c17c404830>, 'Connection to 171.119.204.48 timed out. (connect timeout=3.05)')) | 域名: 171.119.204.48
+[2026-12-10 21:03:34] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 3.85s
+[2026-12-10 21:03:34] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 3.87s
+[2026-12-10 21:03:34] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.06s
+[2026-12-10 21:03:35] ✅ 测速成功: http://82.157.146.229:8900/play/673168256
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 1.17s
+[2026-12-10 21:03:37] ✅ 测速成功: http://117.146.74.202:1234/673168256
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.92s
+[2026-12-10 21:03:37] ✅ 测速成功: http://124.165.188.116:7788/673168256
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 3.72s
+[2026-12-10 21:03:37] ✅ 测速成功: http://121.29.157.210:7788/608807423
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 5.69s
+[2026-12-10 21:03:37] ✅ 测速成功: http://124.165.188.116:7788/624878356
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 6.82s
+[2026-12-10 21:03:37] ✅ 测速成功: http://124.165.188.116:7788/608807423
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 6.81s
+[2026-12-10 21:03:37] ✅ 测速成功: http://47.103.64.145:8014/673168256
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.71s
+[2026-12-10 21:03:37] ✅ 测速成功: http://116.52.173.117:1234/608807423
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 6.82s
+[2026-12-10 21:03:37] ✅ 测速成功: http://117.146.74.202:1234/608807423
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 6.82s
+[2026-12-10 21:03:37] ✅ 测速成功: http://47.103.64.145:8014/608807423
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 6.36s
+[2026-12-10 21:03:38] ✅ 测速成功: http://122.136.195.178:8085/hls/17/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:03:38] ✅ 测速成功: http://117.146.74.202:1234/608807420
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.28s
+[2026-12-10 21:03:38] ✅ 测速成功: http://124.165.188.116:7788/608807420
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 1.31s
+[2026-12-10 21:03:38] ✅ 测速成功: http://47.103.64.145:8014/608807420
    速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.33s
-[2026-12-10 03:58:43] ✅ 测速成功: http://122.136.195.178:8085/hls/14/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-12-10 03:58:43] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.55s
-[2026-12-10 03:58:43] ✅ 测速成功: http://82.157.146.229:8900/play/673168223
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.42s
-[2026-12-10 03:58:43] ✅ 测速成功: http://114.228.118.207:7788/624878440
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.25s
-[2026-12-10 03:58:43] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv14
-   速度: 382.81KB/s | 数据量: 0.4KB | 总耗时: 0.68s
-[2026-12-10 03:58:43] ✅ 测速成功: http://116.52.173.117:1234/624878440
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-12-10 03:58:43] ✅ 测速成功: http://117.146.74.202:1234/624878440
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.57s
-[2026-12-10 03:58:43] ✅ 测速成功: http://124.165.188.116:7788/624878440
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.35s
-[2026-12-10 03:58:43] ✅ 测速成功: http://122.136.195.178:8085/hls/15/index.m3u8
-   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.41s
-[2026-12-10 03:58:43] ✅ 测速成功: http://101.66.194.75:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2873.05KB/s | 数据量: 2.9KB | 总耗时: 0.42s
-[2026-12-10 03:58:43] ✅ 测速成功: http://82.157.146.229:8900/play/624878970
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.37s
-[2026-12-10 03:58:44] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv15
-   速度: 382.81KB/s | 数据量: 0.4KB | 总耗时: 0.93s
-[2026-12-10 03:58:44] ✅ 测速成功: http://82.157.146.229:8900/play/968663920
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.52s
-[2026-12-10 03:58:44] ✅ 测速成功: http://114.228.118.207:7788/673168223
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.41s
-[2026-12-10 03:58:44] ✅ 测速成功: http://47.103.64.145:8014/673168223
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.43s
-[2026-12-10 03:58:44] ✅ 测速成功: http://124.165.188.116:7788/673168223
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.26s
-[2026-12-10 03:58:44] ✅ 测速成功: http://113.26.251.182:8009/hls/83/index.m3u8
-   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 0.36s
-[2026-12-10 03:58:44] ✅ 测速成功: http://117.146.74.202:1234/673168223
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.55s
-[2026-12-10 03:58:45] ✅ 测速成功: http://www.zyxrmt.cn:8009/hls/83/index.m3u8
-   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 0.60s
-[2026-12-10 03:58:45] ✅ 测速成功: http://117.146.74.202:1234/624878970
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-12-10 03:58:45] ✅ 测速成功: http://47.103.64.145:8014/624878970
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.43s
-[2026-12-10 03:58:45] ✅ 测速成功: http://117.146.74.202:1234/968663920
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.38s
-[2026-12-10 03:58:45] ✅ 测速成功: http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.37s
-[2026-12-10 03:58:45] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.52s
-[2026-12-10 03:58:45] ✅ 测速成功: http://82.157.146.229:8900/play/630287636
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.42s
-[2026-12-10 03:58:45] ✅ 测速成功: http://47.103.64.145:8014/968663920
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.44s
-[2026-12-10 03:58:45] ✅ 测速成功: http://play.kankanlive.com/live/1711956137852982.m3u8
-   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 1.02s
-[2026-12-10 03:58:45] ✅ 测速成功: http://114.228.118.207:7788/952383261
+[2026-12-10 21:03:38] ✅ 测速成功: http://114.228.118.207:7788/608807420
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.40s
+[2026-12-10 21:03:39] ✅ 测速成功: http://36.110.54.118:866/hls/1/index.m3u8
+   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 1.50s
+[2026-12-10 21:03:39] ✅ 测速成功: http://114.228.118.207:7788/673168256
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 3.36s
+[2026-12-10 21:03:39] ✅ 测速成功: http://27.129.145.110:4433/hls/1/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.50s
+[2026-12-10 21:03:39] ✅ 测速成功: http://121.29.157.210:7788/673168256
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.86s
+[2026-12-10 21:03:39] ✅ 测速成功: http://121.29.157.210:7788/608807420
    速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.36s
-[2026-12-10 03:58:46] ✅ 测速成功: http://124.165.188.116:7788/952383261
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.42s
-[2026-12-10 03:58:46] ✅ 测速成功: http://116.52.173.117:1234/952383261
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.37s
-[2026-12-10 03:58:46] ✅ 测速成功: http://82.157.146.229:8900/play/641886773
-   速度: 321.60KB/s | 数据量: 3072.0KB | 总耗时: 11.38s
-[2026-12-10 03:58:46] ✅ 测速成功: http://36.110.54.118:866/hls/14/index.m3u8
-   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.93s
-[2026-12-10 03:58:46] ✅ 测速成功: http://go.kdsvip.top/ysp/ahws
-   速度: 334.96KB/s | 数据量: 0.3KB | 总耗时: 1.47s
-[2026-12-10 03:58:46] ✅ 测速成功: http://82.157.146.229:8900/play/956923145
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.49s
-[2026-12-10 03:58:46] ✅ 测速成功: http://114.228.118.207:7788/630287636
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.30s
-[2026-12-10 03:58:46] ✅ 测速成功: http://116.52.173.117:1234/630287636
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.41s
-[2026-12-10 03:58:47] ✅ 测速成功: http://47.103.64.145:8014/630287636
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.32s
-[2026-12-10 03:58:47] ✅ 测速成功: http://124.165.188.116:7788/630287636
+[2026-12-10 21:03:39] ✅ 测速成功: http://122.136.195.178:8085/hls/1/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:03:40] ✅ 测速成功: http://82.157.146.229:8900/play/631780532
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.84s
+[2026-12-10 21:03:40] ✅ 测速成功: http://82.157.146.229:8900/play/608807420
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 2.58s
+[2026-12-10 21:03:40] ✅ 测速成功: http://113.26.251.182:8009/hls/1/index.m3u8
+   速度: 244.14KB/s | 数据量: 0.2KB | 总耗时: 1.26s
+[2026-12-10 21:03:40] ✅ 测速成功: http://116.52.173.117:1234/608807420
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.73s
+[2026-12-10 21:03:40] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.44s
+[2026-12-10 21:03:40] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.25s
+[2026-12-10 21:03:40] ✅ 测速成功: http://222.240.44.42:12810/newlive/live/hls/1/live.m3u8
+   速度: 201.17KB/s | 数据量: 0.2KB | 总耗时: 1.56s
+[2026-12-10 21:03:40] ✅ 测速成功: http://117.146.74.202:1234/631780532
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.31s
+[2026-12-10 21:03:40] ✅ 测速成功: http://47.103.64.145:8014/631780532
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.47s
+[2026-12-10 21:03:41] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv2
+   速度: 1041.99KB/s | 数据量: 1.0KB | 总耗时: 1.21s
+[2026-12-10 21:03:41] ✅ 测速成功: http://124.165.188.116:7788/631780532
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 1.35s
+[2026-12-10 21:03:41] ✅ 测速成功: http://121.29.157.210:7788/631780532
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:03:41] ✅ 测速成功: http://116.52.173.117:1234/631780532
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.28s
+[2026-12-10 21:03:41] ✅ 测速成功: http://112.27.145.212:9902/tsfile/live/1502_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 433.59KB/s | 数据量: 0.4KB | 总耗时: 0.38s
+[2026-12-10 21:03:41] ✅ 测速成功: http://82.157.146.229:8900/play/624878271
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 1.48s
+[2026-12-10 21:03:42] ✅ 测速成功: http://114.228.118.207:7788/624878271
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.39s
+[2026-12-10 21:03:42] ✅ 测速成功: http://114.228.118.207:7788/631780532
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.29s
+[2026-12-10 21:03:42] ✅ 测速成功: http://47.103.64.145:8014/624878271
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.25s
+[2026-12-10 21:03:42] ✅ 测速成功: http://124.165.188.116:7788/624878271
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.31s
+[2026-12-10 21:03:43] ✅ 测速成功: http://116.52.173.117:1234/624878271
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.41s
+[2026-12-10 21:03:43] ✅ 测速成功: http://124.165.188.116:7788/631780421
    速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.26s
-[2026-12-10 03:58:47] ✅ 测速成功: http://124.165.188.116:7788/956923145
+[2026-12-10 21:03:43] ❌ 测速失败: http://60.187.246.34:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+   错误: HTTPConnectionPool(host='60.187.246.34', port=85): Max retries exceeded with url: /tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0 (Caused by ConnectTimeoutError(<HTTPConnection(host='60.187.246.34', port=85) at 0x78c17d99f2f0>, 'Connection to 60.187.246.34 timed out. (connect timeout=3.05)')) | 域名: 60.187.246.34
+[2026-12-10 21:03:43] ✅ 测速成功: http://124.165.188.116:7788/608807419
    速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.27s
-[2026-12-10 03:58:47] ✅ 测速成功: http://117.146.74.202:1234/630287636
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.53s
-[2026-12-10 03:58:47] ✅ 测速成功: http://114.228.118.207:7788/738910914
-   速度: 53.71KB/s | 数据量: 0.1KB | 总耗时: 0.37s
-[2026-12-10 03:58:47] ✅ 测速成功: http://47.103.64.145:8014/956923145
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.45s
-[2026-12-10 03:58:47] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.58s
-[2026-12-10 03:58:47] ✅ 测速成功: http://124.165.188.116:7788/738910914
-   速度: 53.71KB/s | 数据量: 0.1KB | 总耗时: 0.45s
-[2026-12-10 03:58:47] ✅ 测速成功: http://116.52.173.117:1234/738910914
-   速度: 53.71KB/s | 数据量: 0.1KB | 总耗时: 0.38s
-[2026-12-10 03:58:47] ✅ 测速成功: http://116.52.173.117:1234/956923145
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.27s
-[2026-12-10 03:58:47] ✅ 测速成功: http://82.157.146.229:8900/play/651632648
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.39s
-[2026-12-10 03:58:48] ✅ 测速成功: http://114.228.118.207:7788/956923145
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.44s
-[2026-12-10 03:58:48] ✅ 测速成功: http://117.146.74.202:1234/956923145
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.56s
-[2026-12-10 03:58:48] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.53s
-[2026-12-10 03:58:48] ✅ 测速成功: http://go.kdsvip.top/ysp/cqws
-   速度: 334.96KB/s | 数据量: 0.3KB | 总耗时: 1.11s
-[2026-12-10 03:58:48] ✅ 测速成功: http://82.157.146.229:8900/play/849116810
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.38s
-[2026-12-10 03:58:48] ✅ 测速成功: http://go.kdsvip.top/ysp/btws
-   速度: 330.08KB/s | 数据量: 0.3KB | 总耗时: 1.89s
-[2026-12-10 03:58:48] ✅ 测速成功: http://124.165.188.116:7788/651632648
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.40s
-[2026-12-10 03:58:48] ✅ 测速成功: http://117.146.74.202:1234/651632648
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.35s
-[2026-12-10 03:58:48] ✅ 测速成功: http://47.103.64.145:8014/651632648
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.43s
-[2026-12-10 03:58:49] ✅ 测速成功: http://114.228.118.207:7788/651632648
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.22s
-[2026-12-10 03:58:49] ✅ 测速成功: http://116.52.173.117:1234/651632648
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.38s
-[2026-12-10 03:58:49] ✅ 测速成功: http://go.kdsvip.top/ysp/dnws
-   速度: 334.96KB/s | 数据量: 0.3KB | 总耗时: 0.92s
-[2026-12-10 03:58:49] ✅ 测速成功: http://175.24.134.198:1234/849119120
-   速度: 53.71KB/s | 数据量: 0.1KB | 总耗时: 0.43s
-[2026-12-10 03:58:49] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.46s
-[2026-12-10 03:58:49] ✅ 测速成功: http://121.9.14.195:50085/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.36s
-[2026-12-10 03:58:49] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.55s
-[2026-12-10 03:58:49] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.44s
-[2026-12-10 03:58:49] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.53s
-[2026-12-10 03:58:49] ✅ 测速成功: http://82.157.146.229:8900/play/947472496
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.37s
-[2026-12-10 03:58:49] ✅ 测速成功: http://go.kdsvip.top/ysp/gxws
-   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 0.92s
-[2026-12-10 03:58:50] ✅ 测速成功: http://82.157.146.229:8900/play/962042070
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.55s
-[2026-12-10 03:58:50] ✅ 测速成功: http://114.228.118.207:7788/947472496
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.18s
-[2026-12-10 03:58:50] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.44s
-[2026-12-10 03:58:50] ✅ 测速成功: http://124.165.188.116:7788/947472496
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.45s
-[2026-12-10 03:58:50] ✅ 测速成功: http://47.103.64.145:8014/947472496
+[2026-12-10 21:03:43] ✅ 测速成功: http://82.157.146.229:8900/play/608807416
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.81s
+[2026-12-10 21:03:44] ✅ 测速成功: http://114.228.118.207:7788/608807416
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.26s
+[2026-12-10 21:03:44] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 2.64s
+[2026-12-10 21:03:44] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 3.98s
+[2026-12-10 21:03:44] ✅ 测速成功: http://114.228.118.207:7788/608807419
    速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.29s
-[2026-12-10 03:58:50] ✅ 测速成功: http://116.52.173.117:1234/947472496
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.38s
-[2026-12-10 03:58:51] ✅ 测速成功: http://114.228.118.207:7788/962042070
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.36s
-[2026-12-10 03:58:51] ✅ 测速成功: http://124.165.188.116:7788/962042070
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.30s
-[2026-12-10 03:58:51] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.53s
-[2026-12-10 03:58:51] ✅ 测速成功: http://go.kdsvip.top/ysp/hbws
-   速度: 335.94KB/s | 数据量: 0.3KB | 总耗时: 0.96s
-[2026-12-10 03:58:51] ✅ 测速成功: http://47.103.64.145:8014/962042070
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.31s
-[2026-12-10 03:58:52] ✅ 测速成功: http://36.110.54.118:866/hls/25/index.m3u8
-   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.35s
-[2026-12-10 03:58:52] ✅ 测速成功: http://116.52.173.117:1234/962042070
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-12-10 03:58:52] ✅ 测速成功: http://117.146.74.202:1234/962042070
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.41s
-[2026-12-10 03:58:52] ✅ 测速成功: http://47.103.64.145:8014/738906901
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.52s
-[2026-12-10 03:58:52] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.70s
-[2026-12-10 03:58:52] ✅ 测速成功: http://117.146.74.202:1234/738906901
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.42s
-[2026-12-10 03:58:52] ✅ 测速成功: http://222.89.19.83:808/hls/57/index.m3u8
-   速度: 228.52KB/s | 数据量: 0.2KB | 总耗时: 0.85s
-[2026-12-10 03:58:52] ✅ 测速成功: http://182.91.124.224:8801/tsfile/live/1063_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 635.74KB/s | 数据量: 0.6KB | 总耗时: 0.41s
-[2026-12-10 03:58:53] ✅ 测速成功: http://go.kdsvip.top/ysp/hainws
-   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 0.93s
-[2026-12-10 03:58:53] ✅ 测速成功: http://114.228.118.207:7788/947472502
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.27s
-[2026-12-10 03:58:53] ✅ 测速成功: http://116.52.173.117:1234/947472502
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-12-10 03:58:53] ✅ 测速成功: http://124.165.188.116:7788/947472502
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.45s
-[2026-12-10 03:58:53] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.47s
-[2026-12-10 03:58:53] ✅ 测速成功: http://116.52.173.117:1234/790187291
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.27s
-[2026-12-10 03:58:53] ✅ 测速成功: http://167.88.62.43:64011/0.ts
-   速度: 1590.82KB/s | 数据量: 8674.4KB | 总耗时: 5.59s
-[2026-12-10 03:58:54] ✅ 测速成功: http://124.165.188.116:7788/790187291
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.47s
-[2026-12-10 03:58:54] ✅ 测速成功: http://82.157.146.229:8900/play/623899368
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.63s
-[2026-12-10 03:58:54] ✅ 测速成功: http://114.228.118.207:7788/790187291
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.38s
-[2026-12-10 03:58:54] ✅ 测速成功: https://kavencat01.kodview.com/live/hnntv.php?id=hnws
-   速度: 1290.04KB/s | 数据量: 1.3KB | 总耗时: 2.21s
-[2026-12-10 03:58:54] ✅ 测速成功: http://124.165.188.116:7788/947472500
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.39s
-[2026-12-10 03:58:54] ✅ 测速成功: http://go.kdsvip.top/ysp/jlws
-   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 0.99s
-[2026-12-10 03:58:54] ✅ 测速成功: http://114.228.118.207:7788/947472500
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.46s
-[2026-12-10 03:58:55] ✅ 测速成功: http://116.52.173.117:1234/947472500
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.39s
-[2026-12-10 03:58:55] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.47s
-[2026-12-10 03:58:55] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
-   速度: 2304.76KB/s | 数据量: 12288.0KB | 总耗时: 6.93s
-[2026-12-10 03:58:55] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
-   速度: 2263.08KB/s | 数据量: 12288.0KB | 总耗时: 7.06s
-[2026-12-10 03:58:55] ✅ 测速成功: http://116.52.173.117:1234/623899368
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.20s
-[2026-12-10 03:58:55] ✅ 测速成功: http://82.157.146.229:8900/play/783847495
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.52s
-[2026-12-10 03:58:55] ✅ 测速成功: http://114.228.118.207:7788/623899368
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.38s
-[2026-12-10 03:58:56] ✅ 测速成功: http://47.103.64.145:8014/623899368
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.34s
-[2026-12-10 03:58:56] ✅ 测速成功: http://60.187.246.34:85/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.36s
-[2026-12-10 03:58:56] ✅ 测速成功: http://124.165.188.116:7788/623899368
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.35s
-[2026-12-10 03:58:56] ✅ 测速成功: http://117.146.74.202:1234/623899368
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.56s
-[2026-12-10 03:58:56] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.44s
-[2026-12-10 03:58:56] ✅ 测速成功: http://124.165.188.116:7788/783847495
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.45s
-[2026-12-10 03:58:56] ✅ 测速成功: http://82.157.146.229:8900/play/630291707
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.52s
-[2026-12-10 03:58:56] ✅ 测速成功: http://47.103.64.145:8014/783847495
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.32s
-[2026-12-10 03:58:56] ✅ 测速成功: http://117.146.74.202:1234/783847495
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.53s
-[2026-12-10 03:58:56] ✅ 测速成功: http://114.228.118.207:7788/783847495
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.29s
-[2026-12-10 03:58:56] ✅ 测速成功: http://116.52.173.117:1234/783847495
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.36s
-[2026-12-10 03:58:57] ✅ 测速成功: http://82.157.146.229:8900/play/956904896
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.49s
-[2026-12-10 03:58:57] ✅ 测速成功: http://175.24.134.198:1234/956904896
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.35s
-[2026-12-10 03:58:57] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.42s
-[2026-12-10 03:58:57] ✅ 测速成功: http://47.103.64.145:8014/630291707
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.37s
-[2026-12-10 03:58:57] ✅ 测速成功: http://124.165.188.116:7788/630291707
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.25s
-[2026-12-10 03:58:57] ✅ 测速成功: http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s
-[2026-12-10 03:58:57] ✅ 测速成功: http://114.228.118.207:7788/630291707
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.27s
-[2026-12-10 03:58:57] ✅ 测速成功: http://117.146.74.202:1234/630291707
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.54s
-[2026-12-10 03:58:57] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.39s
-[2026-12-10 03:58:57] ✅ 测速成功: http://116.52.173.117:1234/630291707
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.37s
-[2026-12-10 03:58:58] ✅ 测速成功: http://47.103.64.145:8014/956904896
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.25s
-[2026-12-10 03:58:58] ✅ 测速成功: http://go.kdsvip.top/ysp/nmgws
-   速度: 333.01KB/s | 数据量: 0.3KB | 总耗时: 1.10s
-[2026-12-10 03:58:58] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.48s
-[2026-12-10 03:58:58] ✅ 测速成功: http://117.146.74.202:1234/956904896
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.56s
-[2026-12-10 03:58:58] ✅ 测速成功: http://82.157.146.229:8900/play/609154353
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.49s
-[2026-12-10 03:58:58] ✅ 测速成功: http://114.228.118.207:7788/738910535
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.24s
-[2026-12-10 03:58:58] ✅ 测速成功: http://go.kdsvip.top/ysp/nxws
-   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.17s
-[2026-12-10 03:58:58] ✅ 测速成功: http://116.52.173.117:1234/738910535
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.37s
-[2026-12-10 03:58:59] ✅ 测速成功: http://124.165.188.116:7788/947472506
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.28s
-[2026-12-10 03:58:59] ✅ 测速成功: http://124.165.188.116:7788/738910535
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.44s
-[2026-12-10 03:58:59] ✅ 测速成功: http://114.228.118.207:7788/947472506
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.25s
-[2026-12-10 03:58:59] ✅ 测速成功: http://go.kdsvip.top/ysp/qhws
-   速度: 330.08KB/s | 数据量: 0.3KB | 总耗时: 0.95s
-[2026-12-10 03:58:59] ✅ 测速成功: http://116.52.173.117:1234/947472506
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.30s
-[2026-12-10 03:58:59] ✅ 测速成功: http://116.52.173.117:1234/609154353
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.24s
-[2026-12-10 03:59:00] ✅ 测速成功: http://114.228.118.207:7788/609154353
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.51s
-[2026-12-10 03:59:00] ✅ 测速成功: http://124.165.188.116:7788/609154353
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.33s
-[2026-12-10 03:59:00] ✅ 测速成功: http://47.103.64.145:8014/609154353
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.32s
-[2026-12-10 03:59:00] ✅ 测速成功: http://117.146.74.202:1234/609154353
-   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.40s
-[2026-12-10 03:59:00] ✅ 测速成功: http://114.228.118.207:7788/961023778
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.23s
-[2026-12-10 03:59:00] ✅ 测速成功: http://101.66.194.75:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.41s
-[2026-12-10 03:59:00] ✅ 测速成功: http://116.52.173.117:1234/961023778
+[2026-12-10 21:03:44] ✅ 测速成功: http://116.52.173.117:1234/631780421
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.32s
+[2026-12-10 21:03:44] ✅ 测速成功: http://47.103.64.145:8014/608807416
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.26s
+[2026-12-10 21:03:44] ✅ 测速成功: http://47.103.64.145:8014/631780421
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.29s
+[2026-12-10 21:03:45] ✅ 测速成功: http://122.136.195.178:8085/hls/4/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:03:45] ✅ 测速成功: http://82.157.146.229:8900/play/608807419
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.81s
+[2026-12-10 21:03:45] ✅ 测速成功: http://82.157.146.229:8900/play/631780421
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 1.62s
+[2026-12-10 21:03:45] ✅ 测速成功: http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
+   速度: 232.42KB/s | 数据量: 0.2KB | 总耗时: 0.35s
+[2026-12-10 21:03:45] ✅ 测速成功: http://117.146.74.202:1234/608807419
    速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.26s
-[2026-12-10 03:59:00] ✅ 测速成功: http://124.165.188.116:7788/961023778
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.34s
-[2026-12-10 03:59:00] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.48s
-[2026-12-10 03:59:00] ✅ 测速成功: http://go.kdsvip.top/ysp/ssws
-   速度: 641.60KB/s | 数据量: 0.6KB | 总耗时: 1.27s
-[2026-12-10 03:59:00] ✅ 测速成功: http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
-   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 0.58s
-[2026-12-10 03:59:00] ✅ 测速成功: http://go.kdsvip.top/ysp/sxiws
-   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 0.90s
-[2026-12-10 03:59:01] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.45s
-[2026-12-10 03:59:01] ✅ 测速成功: http://82.157.146.229:8900/play/738910838
-   速度: 7308.59KB/s | 数据量: 7.3KB | 总耗时: 0.80s
-[2026-12-10 03:59:01] ✅ 测速成功: http://go.kdsvip.top/ysp/sxws
-   速度: 333.01KB/s | 数据量: 0.3KB | 总耗时: 0.85s
-[2026-12-10 03:59:01] ✅ 测速成功: http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
-   速度: 497.07KB/s | 数据量: 0.5KB | 总耗时: 0.88s
-[2026-12-10 03:59:01] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.53s
-[2026-12-10 03:59:01] ✅ 测速成功: http://112.99.195.122:65000/tsfile/live/0110_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-12-10 03:59:01] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.55s
-[2026-12-10 03:59:01] ✅ 测速成功: http://114.228.118.207:7788/738910838
-   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.25s
-[2026-12-10 03:59:01] ✅ 测速成功: http://go.kdsvip.top/ysp/tjws
-   速度: 333.98KB/s | 数据量: 0.3KB | 总耗时: 0.83s
-[2026-12-10 03:59:01] ✅ 测速成功: http://116.52.173.117:1234/738910838
+[2026-12-10 21:03:45] ✅ 测速成功: http://47.103.64.145:8014/608807419
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.40s
+[2026-12-10 21:03:46] ✅ 测速成功: http://114.228.118.207:7788/631780421
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 3.40s
+[2026-12-10 21:03:46] ✅ 测速成功: http://124.165.188.116:7788/608807416
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 2.36s
+[2026-12-10 21:03:46] ✅ 测速成功: http://47.103.64.145:8014/641886773
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.23s
+[2026-12-10 21:03:46] ✅ 测速成功: http://121.29.157.210:7788/641886773
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.91s
+[2026-12-10 21:03:47] ✅ 测速成功: http://124.165.188.116:7788/641886773
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 2.04s
+[2026-12-10 21:03:47] ✅ 测速成功: http://117.146.74.202:1234/641886773
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.34s
+[2026-12-10 21:03:47] ✅ 测速成功: http://82.157.146.229:8900/play/624878396
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.55s
+[2026-12-10 21:03:47] ✅ 测速成功: http://114.228.118.207:7788/641886773
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.32s
+[2026-12-10 21:03:47] ✅ 测速成功: http://116.52.173.117:1234/608807419
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 3.33s
+[2026-12-10 21:03:48] ✅ 测速成功: http://124.165.188.116:7788/624878396
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.35s
+[2026-12-10 21:03:48] ✅ 测速成功: http://47.103.64.145:8014/624878396
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.32s
+[2026-12-10 21:03:48] ✅ 测速成功: http://114.228.118.207:7788/624878396
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.31s
+[2026-12-10 21:03:48] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.76s
+[2026-12-10 21:03:48] ✅ 测速成功: http://82.157.146.229:8900/play/673168121
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.55s
+[2026-12-10 21:03:48] ✅ 测速成功: http://113.26.251.182:8009/hls/18/index.m3u8
+   速度: 244.14KB/s | 数据量: 0.2KB | 总耗时: 2.33s
+[2026-12-10 21:03:49] ✅ 测速成功: http://113.26.251.182:8009/hls/7/index.m3u8
+   速度: 248.05KB/s | 数据量: 0.2KB | 总耗时: 1.54s
+[2026-12-10 21:03:49] ✅ 测速成功: http://116.52.173.117:1234/624878396
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.85s
+[2026-12-10 21:03:49] ✅ 测速成功: http://116.52.173.117:1234/673168121
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.32s
+[2026-12-10 21:03:50] ✅ 测速成功: http://124.165.188.116:7788/673168121
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.28s
+[2026-12-10 21:03:50] ✅ 测速成功: http://27.129.145.110:4433/hls/9/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:03:50] ✅ 测速成功: http://116.52.173.117:1234/641886773
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 4.35s
+[2026-12-10 21:03:50] ✅ 测速成功: http://tv.cloudcdn.me:80/live.ts?channelId=133078&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+   速度: 2378.33KB/s | 数据量: 11746.1KB | 总耗时: 6.22s
+[2026-12-10 21:03:50] ✅ 测速成功: http://121.29.157.210:7788/673168121
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.84s
+[2026-12-10 21:03:50] ✅ 测速成功: http://113.26.251.182:8009/hls/10/index.m3u8
+   速度: 244.14KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:03:51] ✅ 测速成功: http://117.146.74.202:1234/673168121
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.30s
+[2026-12-10 21:03:51] ✅ 测速成功: http://82.157.146.229:8900/play/624878405
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.52s
+[2026-12-10 21:03:51] ✅ 测速成功: http://121.29.157.210:7788/673168140
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.32s
+[2026-12-10 21:03:51] ✅ 测速成功: http://114.228.118.207:7788/673168140
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.30s
+[2026-12-10 21:03:52] ✅ 测速成功: http://114.228.118.207:7788/624878405
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:03:52] ❌ 测速失败: http://60.187.246.34:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+   错误: HTTPConnectionPool(host='60.187.246.34', port=85): Max retries exceeded with url: /tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0 (Caused by ConnectTimeoutError(<HTTPConnection(host='60.187.246.34', port=85) at 0x78c17d86b0b0>, 'Connection to 60.187.246.34 timed out. (connect timeout=3.05)')) | 域名: 60.187.246.34
+[2026-12-10 21:03:52] ✅ 测速成功: http://114.228.118.207:7788/673168121
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 4.00s
+[2026-12-10 21:03:52] ✅ 测速成功: http://47.103.64.145:8014/624878405
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.88s
+[2026-12-10 21:03:52] ✅ 测速成功: http://36.110.54.118:866/hls/10/index.m3u8
+   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 1.26s
+[2026-12-10 21:03:52] ✅ 测速成功: http://27.129.145.110:4433/hls/10/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:03:52] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.13s
+[2026-12-10 21:03:52] ✅ 测速成功: http://222.89.19.16:808/hls/10/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.49s
+[2026-12-10 21:03:53] ✅ 测速成功: http://116.52.173.117:1234/624878405
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.33s
+[2026-12-10 21:03:53] ✅ 测速成功: http://82.157.146.229:8900/play/641886773
+   速度: 513.88KB/s | 数据量: 3072.0KB | 总耗时: 8.48s
+[2026-12-10 21:03:53] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.81s
+[2026-12-10 21:03:53] ✅ 测速成功: http://124.165.188.116:7788/624878405
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 2.31s
+[2026-12-10 21:03:53] ✅ 测速成功: http://82.157.146.229:8900/play/673168185
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.83s
+[2026-12-10 21:03:53] ✅ 测速成功: http://183.223.157.123:85/tsfile/live/0012_1.m3u8?key=txiptv
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.44s
+[2026-12-10 21:03:53] ✅ 测速成功: http://117.146.74.202:1234/624878405
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.82s
+[2026-12-10 21:03:54] ✅ 测速成功: http://122.136.195.178:8085/hls/12/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:03:54] ✅ 测速成功: http://113.26.251.182:8009/hls/12/index.m3u8
+   速度: 234.38KB/s | 数据量: 0.2KB | 总耗时: 0.48s
+[2026-12-10 21:03:54] ✅ 测速成功: http://122.136.195.178:8085/hls/16/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:03:54] ✅ 测速成功: http://61.143.43.2:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 0.46s
+[2026-12-10 21:03:54] ✅ 测速成功: http://222.89.19.16:808/hls/12/index.m3u8
+   速度: 230.47KB/s | 数据量: 0.2KB | 总耗时: 1.51s
+[2026-12-10 21:03:54] ✅ 测速成功: http://117.146.74.202:1234/673168185
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.83s
+[2026-12-10 21:03:55] ✅ 测速成功: http://47.103.64.145:8014/673168185
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.26s
+[2026-12-10 21:03:55] ✅ 测速成功: http://114.228.118.207:7788/673168185
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.38s
+[2026-12-10 21:03:55] ✅ 测速成功: http://122.136.195.178:8085/hls/5/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.50s
+[2026-12-10 21:03:55] ❌ 测速失败: http://222.89.19.83:808/hls/12/index.m3u8
+   错误: HTTPConnectionPool(host='222.89.19.83', port=808): Max retries exceeded with url: /hls/12/index.m3u8 (Caused by ConnectTimeoutError(<HTTPConnection(host='222.89.19.83', port=808) at 0x78c17d488ef0>, 'Connection to 222.89.19.83 timed out. (connect timeout=3.05)')) | 域名: 222.89.19.83
+[2026-12-10 21:03:55] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.35s
+[2026-12-10 21:03:55] ✅ 测速成功: http://124.165.188.116:7788/673168185
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 3.30s
+[2026-12-10 21:03:56] ✅ 测速成功: http://121.29.157.210:7788/641886683
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.34s
+[2026-12-10 21:03:56] ✅ 测速成功: http://124.165.188.116:7788/641886683
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 2.34s
+[2026-12-10 21:03:56] ✅ 测速成功: http://124.165.188.116:7788/667987558
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 1.33s
+[2026-12-10 21:03:56] ✅ 测速成功: http://117.146.74.202:1234/667987558
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.27s
+[2026-12-10 21:03:56] ✅ 测速成功: http://116.52.173.117:1234/673168185
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 3.61s
+[2026-12-10 21:03:56] ✅ 测速成功: http://82.157.146.229:8900/play/667987558
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.77s
+[2026-12-10 21:03:57] ✅ 测速成功: http://47.103.64.145:8014/667987558
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.85s
+[2026-12-10 21:03:57] ✅ 测速成功: http://122.136.195.178:8085/hls/11/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.53s
+[2026-12-10 21:03:57] ✅ 测速成功: http://116.52.173.117:1234/667987558
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.28s
+[2026-12-10 21:03:57] ✅ 测速成功: http://122.136.195.178:8085/hls/14/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:03:58] ❌ 测速失败: http://60.187.246.34:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+   错误: HTTPConnectionPool(host='60.187.246.34', port=85): Max retries exceeded with url: /tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0 (Caused by ConnectTimeoutError(<HTTPConnection(host='60.187.246.34', port=85) at 0x78c17d488b90>, 'Connection to 60.187.246.34 timed out. (connect timeout=3.05)')) | 域名: 60.187.246.34
+[2026-12-10 21:03:58] ✅ 测速成功: http://114.228.118.207:7788/667987558
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.35s
+[2026-12-10 21:03:58] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv14
+   速度: 382.81KB/s | 数据量: 0.4KB | 总耗时: 1.00s
+[2026-12-10 21:03:58] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.54s
+[2026-12-10 21:03:58] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 3.32s
+[2026-12-10 21:03:58] ✅ 测速成功: http://121.29.157.210:7788/667987558
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.91s
+[2026-12-10 21:03:58] ✅ 测速成功: http://113.26.251.182:8009/hls/14/index.m3u8
+   速度: 234.38KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:03:58] ✅ 测速成功: http://82.157.146.229:8900/play/673168223
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.53s
+[2026-12-10 21:03:58] ✅ 测速成功: http://27.129.145.110:4433/hls/14/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 1.22s
+[2026-12-10 21:03:59] ✅ 测速成功: http://121.29.157.210:7788/624878440
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.27s
+[2026-12-10 21:03:59] ✅ 测速成功: http://27.129.145.110:4433/hls/11/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 2.30s
+[2026-12-10 21:03:59] ✅ 测速成功: http://122.136.195.178:8085/hls/15/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:03:59] ✅ 测速成功: http://101.66.194.75:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2873.05KB/s | 数据量: 2.9KB | 总耗时: 0.54s
+[2026-12-10 21:03:59] ✅ 测速成功: http://47.103.64.145:8014/673168223
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.27s
+[2026-12-10 21:04:00] ✅ 测速成功: http://124.165.188.116:7788/673168223
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 1.27s
+[2026-12-10 21:04:00] ✅ 测速成功: http://82.157.146.229:8900/play/968663920
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.50s
+[2026-12-10 21:04:00] ✅ 测速成功: http://go.kdsvip.top/ysp/cctv15
+   速度: 382.81KB/s | 数据量: 0.4KB | 总耗时: 1.14s
+[2026-12-10 21:04:00] ✅ 测速成功: http://116.52.173.117:1234/673168223
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:00] ✅ 测速成功: http://117.146.74.202:1234/673168223
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.92s
+[2026-12-10 21:04:00] ✅ 测速成功: http://114.228.118.207:7788/673168223
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.12s
+[2026-12-10 21:04:00] ✅ 测速成功: http://121.29.157.210:7788/673168223
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.77s
+[2026-12-10 21:04:00] ✅ 测速成功: http://113.26.251.182:8009/hls/83/index.m3u8
+   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:04:01] ✅ 测速成功: http://47.103.64.145:8014/968663920
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.26s
+[2026-12-10 21:04:01] ✅ 测速成功: http://117.146.74.202:1234/968663920
    速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.25s
-[2026-12-10 03:59:01] ✅ 测速成功: http://124.165.188.116:7788/738910838
-   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.39s
-[2026-12-10 03:59:01] ✅ 测速成功: https://xykt-fix.github.io/Y77.m3u8
-   速度: 1623.05KB/s | 数据量: 1.6KB | 总耗时: 0.04s
-[2026-12-10 03:59:01] RTMP检测异常: rtmp://f13h.mine.nu/sat/tv771 | [Errno 2] No such file or directory: 'ffmpeg'
-[2026-12-10 03:59:01] RTMP检测异常: rtmp://f13h.mine.nu/sat/tv701 | [Errno 2] No such file or directory: 'ffmpeg'
-[2026-12-10 03:59:01] ✅ 测速成功: https://xykt-fix.github.io/play/a02g/index.m3u8
-   速度: 9159.18KB/s | 数据量: 9.2KB | 总耗时: 0.12s
-[2026-12-10 03:59:01] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.54s
-[2026-12-10 03:59:02] ✅ 测速成功: http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
-   速度: 232.42KB/s | 数据量: 0.2KB | 总耗时: 0.39s
-[2026-12-10 03:59:02] ✅ 测速成功: https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
-   速度: 567.38KB/s | 数据量: 0.6KB | 总耗时: 0.04s
-[2026-12-10 03:59:02] ✅ 测速成功: http://go.kdsvip.top/ysp/xmws
-   速度: 334.96KB/s | 数据量: 0.3KB | 总耗时: 0.91s
-[2026-12-10 03:59:02] ✅ 测速成功: https://kbsworld-ott.akamaized.net/hls/live/2002341/kbsworld/master.m3u8
-   速度: 304.69KB/s | 数据量: 0.3KB | 总耗时: 0.15s
-[2026-12-10 03:59:02] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
-   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.63s
-[2026-12-10 03:59:02] ✅ 测速成功: http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-   速度: 802.73KB/s | 数据量: 0.8KB | 总耗时: 0.14s
-[2026-12-10 03:59:02] ✅ 测速成功: https://dikcfc9915kp8.cloudfront.net/hls/1080p/playlist.m3u8
-   速度: 495.12KB/s | 数据量: 0.5KB | 总耗时: 0.35s
-[2026-12-10 03:59:02] ✅ 测速成功: http://go.kdsvip.top/ysp/xzws
-   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 0.91s
-[2026-12-10 03:59:02] ✅ 测速成功: https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 0.52s
-[2026-12-10 03:59:02] ✅ 测速成功: https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-   速度: 537.11KB/s | 数据量: 0.5KB | 总耗时: 0.27s
-[2026-12-10 03:59:02] ✅ 测速成功: https://hwapi.yntv.net/ew265l/z1z6s5.m3u8
-   速度: 265.62KB/s | 数据量: 0.3KB | 总耗时: 0.91s
-[2026-12-10 03:59:03] ✅ 测速成功: https://188sp.711888.xyz/188/video.php
-   速度: 5146.99KB/s | 数据量: 2562.7KB | 总耗时: 1.89s
-[2026-12-10 03:59:04] ✅ 测速成功: http://115.29.208.41:29995/180000001002/00000001000000000016000000007227/1.m3u8
-   速度: 1631.84KB/s | 数据量: 1.6KB | 总耗时: 4.97s
-[2026-12-10 03:59:05] ✅ 测速成功: http://115.29.208.41:29995/180000001001/00000000000000020000000000182274/1.m3u8
-   速度: 1590.82KB/s | 数据量: 1.6KB | 总耗时: 3.89s
+[2026-12-10 21:04:01] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 3.40s
+[2026-12-10 21:04:01] ✅ 测速成功: http://117.146.74.202:1234/624878970
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.27s
+[2026-12-10 21:04:01] ✅ 测速成功: http://121.29.157.210:7788/952383261
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.38s
+[2026-12-10 21:04:02] ✅ 测速成功: http://116.52.173.117:1234/952383261
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.28s
+[2026-12-10 21:04:03] ✅ 测速成功: http://49.87.154.246:85/tsfile/live/0130_1.m3u8?key=txiptv
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 1.49s
+[2026-12-10 21:04:03] ✅ 测速成功: http://www.zyxrmt.cn:8009/hls/83/index.m3u8
+   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 2.70s
+[2026-12-10 21:04:03] ✅ 测速成功: http://124.165.188.116:7788/630287636
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.26s
+[2026-12-10 21:04:03] ✅ 测速成功: http://114.228.118.207:7788/952383261
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.36s
+[2026-12-10 21:04:03] ✅ 测速成功: http://play.kankanlive.com/live/1711956137852982.m3u8
+   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 1.99s
+[2026-12-10 21:04:03] ✅ 测速成功: http://36.110.54.118:866/hls/14/index.m3u8
+   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.50s
+[2026-12-10 21:04:03] ✅ 测速成功: http://go.kdsvip.top/ysp/ahws
+   速度: 334.96KB/s | 数据量: 0.3KB | 总耗时: 2.23s
+[2026-12-10 21:04:03] ✅ 测速成功: http://82.157.146.229:8900/play/630287636
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.92s
+[2026-12-10 21:04:03] ✅ 测速成功: http://124.165.188.116:7788/952383261
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 3.36s
+[2026-12-10 21:04:04] ✅ 测速成功: http://47.103.64.145:8014/630287636
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:04] ✅ 测速成功: http://117.146.74.202:1234/630287636
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.32s
+[2026-12-10 21:04:04] ✅ 测速成功: http://116.52.173.117:1234/630287636
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.36s
+[2026-12-10 21:04:04] ✅ 测速成功: http://114.228.118.207:7788/630287636
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.89s
+[2026-12-10 21:04:04] ✅ 测速成功: http://121.29.157.210:7788/630287636
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.28s
+[2026-12-10 21:04:04] ✅ 测速成功: http://27.129.145.110:4433/hls/28/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 1.53s
+[2026-12-10 21:04:05] ✅ 测速成功: http://124.165.188.116:7788/956923145
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.31s
+[2026-12-10 21:04:05] ✅ 测速成功: http://82.157.146.229:8900/play/956923145
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.87s
+[2026-12-10 21:04:05] ✅ 测速成功: http://124.165.188.116:7788/738910914
+   速度: 53.71KB/s | 数据量: 0.1KB | 总耗时: 0.48s
+[2026-12-10 21:04:05] ✅ 测速成功: http://114.228.118.207:7788/956923145
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.31s
+[2026-12-10 21:04:05] ✅ 测速成功: http://116.52.173.117:1234/738910914
+   速度: 53.71KB/s | 数据量: 0.1KB | 总耗时: 0.49s
+[2026-12-10 21:04:05] ✅ 测速成功: http://121.29.157.210:7788/956923145
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:05] ✅ 测速成功: http://82.157.146.229:8900/play/641886683
+   速度: 339.86KB/s | 数据量: 3072.0KB | 总耗时: 10.97s
+[2026-12-10 21:04:05] ✅ 测速成功: http://222.89.19.16:808/hls/50/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:04:06] ✅ 测速成功: http://114.228.118.207:7788/738910914
+   速度: 53.71KB/s | 数据量: 0.1KB | 总耗时: 1.31s
+[2026-12-10 21:04:06] ✅ 测速成功: http://82.157.146.229:8900/play/651632648
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.51s
+[2026-12-10 21:04:06] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.86s
+[2026-12-10 21:04:06] ✅ 测速成功: http://go.kdsvip.top/ysp/btws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 2.65s
+[2026-12-10 21:04:06] ✅ 测速成功: http://go.kdsvip.top/ysp/cqws
+   速度: 334.96KB/s | 数据量: 0.3KB | 总耗时: 1.32s
+[2026-12-10 21:04:06] ✅ 测速成功: http://121.29.157.210:7788/738910914
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.26s
+[2026-12-10 21:04:06] ❌ 测速失败: http://60.187.246.34:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+   错误: HTTPConnectionPool(host='60.187.246.34', port=85): Max retries exceeded with url: /tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0 (Caused by ConnectTimeoutError(<HTTPConnection(host='60.187.246.34', port=85) at 0x78c17f524ef0>, 'Connection to 60.187.246.34 timed out. (connect timeout=3.05)')) | 域名: 60.187.246.34
+[2026-12-10 21:04:07] ✅ 测速成功: http://27.129.145.110:4433/hls/40/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:04:07] ✅ 测速成功: http://47.103.64.145:8014/651632648
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:07] ✅ 测速成功: http://114.228.118.207:7788/651632648
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.42s
+[2026-12-10 21:04:07] ✅ 测速成功: http://117.146.74.202:1234/651632648
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.26s
+[2026-12-10 21:04:07] ✅ 测速成功: http://121.29.157.210:7788/651632648
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.26s
+[2026-12-10 21:04:08] ✅ 测速成功: http://124.165.188.116:7788/651632648
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 2.29s
+[2026-12-10 21:04:08] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.83s
+[2026-12-10 21:04:08] ✅ 测速成功: http://121.29.157.210:7788/608831231
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:08] ✅ 测速成功: http://114.228.118.207:7788/608831231
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.35s
+[2026-12-10 21:04:08] ✅ 测速成功: http://27.129.145.110:4433/hls/37/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:04:08] ✅ 测速成功: http://go.kdsvip.top/ysp/gsws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.36s
+[2026-12-10 21:04:09] ✅ 测速成功: http://116.52.173.117:1234/651632648
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.79s
+[2026-12-10 21:04:09] ✅ 测速成功: http://go.kdsvip.top/ysp/gzws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.23s
+[2026-12-10 21:04:09] ✅ 测速成功: http://go.kdsvip.top/ysp/gxws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.55s
+[2026-12-10 21:04:09] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.62s
+[2026-12-10 21:04:09] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.49s
+[2026-12-10 21:04:09] ✅ 测速成功: http://124.165.188.116:7788/947472496
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.26s
+[2026-12-10 21:04:09] ✅ 测速成功: http://82.157.146.229:8900/play/947472496
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.59s
+[2026-12-10 21:04:10] ✅ 测速成功: http://27.129.145.110:4433/hls/39/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.51s
+[2026-12-10 21:04:10] ✅ 测速成功: http://114.228.118.207:7788/947472496
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.32s
+[2026-12-10 21:04:10] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.58s
+[2026-12-10 21:04:10] ✅ 测速成功: http://116.52.173.117:1234/947472496
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.34s
+[2026-12-10 21:04:11] ✅ 测速成功: http://47.103.64.145:8014/947472496
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.85s
+[2026-12-10 21:04:11] ✅ 测速成功: http://222.89.19.16:808/hls/47/index.m3u8
+   速度: 230.47KB/s | 数据量: 0.2KB | 总耗时: 2.27s
+[2026-12-10 21:04:11] ✅ 测速成功: http://116.52.173.117:1234/962042070
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:12] ✅ 测速成功: http://117.146.74.202:1234/962042070
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.34s
+[2026-12-10 21:04:12] ✅ 测速成功: http://121.29.157.210:7788/947472496
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.32s
+[2026-12-10 21:04:12] ✅ 测速成功: http://167.88.62.43:64011/0.ts
+   速度: 1584.34KB/s | 数据量: 8697.0KB | 总耗时: 5.53s
+[2026-12-10 21:04:12] ❌ 测速失败: http://60.187.246.34:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
+   错误: HTTPConnectionPool(host='60.187.246.34', port=85): Max retries exceeded with url: /tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0 (Caused by ConnectTimeoutError(<HTTPConnection(host='60.187.246.34', port=85) at 0x78c17d86b530>, 'Connection to 60.187.246.34 timed out. (connect timeout=3.05)')) | 域名: 60.187.246.34
+[2026-12-10 21:04:13] ✅ 测速成功: http://121.29.157.210:7788/962042070
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.26s
+[2026-12-10 21:04:13] ✅ 测速成功: http://117.146.74.202:1234/738906901
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.25s
+[2026-12-10 21:04:13] ✅ 测速成功: http://222.89.19.16:808/hls/36/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 1.24s
+[2026-12-10 21:04:13] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.43s
+[2026-12-10 21:04:14] ✅ 测速成功: http://36.110.54.118:866/hls/25/index.m3u8
+   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 2.00s
+[2026-12-10 21:04:14] ✅ 测速成功: http://116.52.173.117:1234/947472502
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.27s
+[2026-12-10 21:04:14] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.87s
+[2026-12-10 21:04:14] ✅ 测速成功: http://124.165.188.116:7788/947472502
+   速度: 659.18KB/s | 数据量: 0.7KB | 总耗时: 1.30s
+[2026-12-10 21:04:14] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
+   速度: 2280.12KB/s | 数据量: 12288.0KB | 总耗时: 7.66s
+[2026-12-10 21:04:14] ✅ 测速成功: http://114.228.118.207:7788/947472502
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.25s
+[2026-12-10 21:04:14] ✅ 测速成功: http://124.165.188.116:7788/962042070
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 4.51s
+[2026-12-10 21:04:14] ✅ 测速成功: https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817
+   速度: 372.07KB/s | 数据量: 0.4KB | 总耗时: 3.43s
+[2026-12-10 21:04:14] ✅ 测速成功: http://222.89.19.16:808/hls/57/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:04:14] ✅ 测速成功: http://182.91.124.224:8801/tsfile/live/1063_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 635.74KB/s | 数据量: 0.6KB | 总耗时: 0.48s
+[2026-12-10 21:04:15] ✅ 测速成功: http://222.89.19.83:808/hls/57/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 1.01s
+[2026-12-10 21:04:15] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.77s
+[2026-12-10 21:04:15] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
+   速度: 2248.78KB/s | 数据量: 12288.0KB | 总耗时: 8.62s
+[2026-12-10 21:04:15] ✅ 测速成功: http://go.kdsvip.top/ysp/jlws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.13s
+[2026-12-10 21:04:15] ✅ 测速成功: http://124.165.188.116:7788/947472500
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.30s
+[2026-12-10 21:04:15] ❌ 测速失败: http://60.187.246.34:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+   错误: HTTPConnectionPool(host='60.187.246.34', port=85): Max retries exceeded with url: /tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0 (Caused by ConnectTimeoutError(<HTTPConnection(host='60.187.246.34', port=85) at 0x78c17c404cb0>, 'Connection to 60.187.246.34 timed out. (connect timeout=3.05)')) | 域名: 60.187.246.34
+[2026-12-10 21:04:16] ✅ 测速成功: http://101.66.194.75:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2868.16KB/s | 数据量: 2.9KB | 总耗时: 0.45s
+[2026-12-10 21:04:16] ✅ 测速成功: http://222.89.19.16:808/hls/51/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 1.26s
+[2026-12-10 21:04:16] ✅ 测速成功: http://116.52.173.117:1234/947472500
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.95s
+[2026-12-10 21:04:16] ✅ 测速成功: http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 2.01s
+[2026-12-10 21:04:17] ✅ 测速成功: http://82.157.146.229:8900/play/623899368
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 1.25s
+[2026-12-10 21:04:17] ✅ 测速成功: http://47.103.64.145:8014/623899368
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:17] ✅ 测速成功: http://114.228.118.207:7788/947472500
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 3.02s
+[2026-12-10 21:04:17] ✅ 测速成功: http://124.165.188.116:7788/623899368
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.28s
+[2026-12-10 21:04:17] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.69s
+[2026-12-10 21:04:17] ✅ 测速成功: http://117.146.74.202:1234/623899368
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.89s
+[2026-12-10 21:04:18] ✅ 测速成功: http://27.129.145.110:4433/hls/25/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 1.30s
+[2026-12-10 21:04:18] ✅ 测速成功: http://114.228.118.207:7788/623899368
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.84s
+[2026-12-10 21:04:18] ✅ 测速成功: http://121.29.157.210:7788/947472500
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 3.39s
+[2026-12-10 21:04:18] ✅ 测速成功: http://82.157.146.229:8900/play/783847495
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.49s
+[2026-12-10 21:04:18] ✅ 测速成功: https://kavencat01.kodview.com/live/hnntv.php?id=hnws
+   速度: 1290.04KB/s | 数据量: 1.3KB | 总耗时: 4.58s
+[2026-12-10 21:04:18] ✅ 测速成功: http://116.52.173.117:1234/623899368
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 3.03s
+[2026-12-10 21:04:19] ✅ 测速成功: http://124.165.188.116:7788/783847495
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.32s
+[2026-12-10 21:04:19] ✅ 测速成功: http://47.103.64.145:8014/783847495
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.24s
+[2026-12-10 21:04:19] ✅ 测速成功: http://82.157.146.229:8900/play/630291707
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.50s
+[2026-12-10 21:04:19] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.81s
+[2026-12-10 21:04:19] ✅ 测速成功: http://114.228.118.207:7788/783847495
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.84s
+[2026-12-10 21:04:20] ✅ 测速成功: http://124.165.188.116:7788/630291707
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.30s
+[2026-12-10 21:04:20] ✅ 测速成功: http://82.157.146.229:8900/play/956904896
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.84s
+[2026-12-10 21:04:20] ✅ 测速成功: http://47.103.64.145:8014/630291707
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.26s
+[2026-12-10 21:04:20] ✅ 测速成功: http://117.146.74.202:1234/630291707
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:20] ✅ 测速成功: http://121.29.157.210:7788/783847495
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.28s
+[2026-12-10 21:04:20] ✅ 测速成功: http://61.143.43.2:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.46s
+[2026-12-10 21:04:20] ✅ 测速成功: http://116.52.173.117:1234/783847495
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 3.62s
+[2026-12-10 21:04:20] ✅ 测速成功: http://116.52.173.117:1234/630291707
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.85s
+[2026-12-10 21:04:21] ✅ 测速成功: http://117.146.74.202:1234/783847495
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 3.29s
+[2026-12-10 21:04:21] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.59s
+[2026-12-10 21:04:21] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.17s
+[2026-12-10 21:04:21] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.71s
+[2026-12-10 21:04:21] ✅ 测速成功: http://114.228.118.207:7788/630291707
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 3.00s
+[2026-12-10 21:04:22] ✅ 测速成功: http://go.kdsvip.top/ysp/nxws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.14s
+[2026-12-10 21:04:22] ✅ 测速成功: http://go.kdsvip.top/ysp/nmgws
+   速度: 333.01KB/s | 数据量: 0.3KB | 总耗时: 1.63s
+[2026-12-10 21:04:22] ✅ 测速成功: http://47.103.64.145:8014/956904896
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.42s
+[2026-12-10 21:04:22] ✅ 测速成功: http://82.157.146.229:8900/play/609154353
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 0.54s
+[2026-12-10 21:04:23] ✅ 测速成功: http://116.52.173.117:1234/947472506
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.30s
+[2026-12-10 21:04:23] ✅ 测速成功: http://114.228.118.207:7788/947472506
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.31s
+[2026-12-10 21:04:23] ✅ 测速成功: http://124.165.188.116:7788/738910535
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 2.44s
+[2026-12-10 21:04:23] ✅ 测速成功: http://go.kdsvip.top/ysp/qhws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.34s
+[2026-12-10 21:04:23] ✅ 测速成功: http://117.146.74.202:1234/609154353
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.34s
+[2026-12-10 21:04:23] ✅ 测速成功: http://124.165.188.116:7788/609154353
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.28s
+[2026-12-10 21:04:24] ✅ 测速成功: http://124.165.188.116:7788/947472506
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 3.35s
+[2026-12-10 21:04:24] ✅ 测速成功: http://121.29.157.210:7788/947472506
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.37s
+[2026-12-10 21:04:24] ✅ 测速成功: http://47.103.64.145:8014/609154353
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 1.24s
+[2026-12-10 21:04:24] ✅ 测速成功: http://go.kdsvip.top/ysp/ssws
+   速度: 641.60KB/s | 数据量: 0.6KB | 总耗时: 1.05s
+[2026-12-10 21:04:24] ✅ 测速成功: http://116.52.173.117:1234/609154353
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.07s
+[2026-12-10 21:04:24] ✅ 测速成功: http://101.66.194.75:9901/tsfile/live/0118_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2858.40KB/s | 数据量: 2.9KB | 总耗时: 0.48s
+[2026-12-10 21:04:24] ✅ 测速成功: http://222.89.19.16:808/hls/56/index.m3u8
+   速度: 229.49KB/s | 数据量: 0.2KB | 总耗时: 0.52s
+[2026-12-10 21:04:24] ✅ 测速成功: http://116.52.173.117:1234/738910535
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 4.11s
+[2026-12-10 21:04:25] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.73s
+[2026-12-10 21:04:25] ✅ 测速成功: http://121.29.157.210:7788/609154353
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 2.30s
+[2026-12-10 21:04:25] ✅ 测速成功: http://114.228.118.207:7788/609154353
+   速度: 643.55KB/s | 数据量: 0.6KB | 总耗时: 2.92s
+[2026-12-10 21:04:25] ✅ 测速成功: http://124.165.188.116:7788/738910838
+   速度: 661.13KB/s | 数据量: 0.7KB | 总耗时: 1.32s
+[2026-12-10 21:04:26] ✅ 测速成功: http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
+   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 1.51s
+[2026-12-10 21:04:26] ✅ 测速成功: http://114.228.118.207:7788/738910838
+   速度: 53.71KB/s | 数据量: 0.1KB | 总耗时: 1.29s
+[2026-12-10 21:04:26] ✅ 测速成功: http://116.52.173.117:1234/738910838
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.28s
+[2026-12-10 21:04:26] ✅ 测速成功: http://121.29.157.210:7788/738910838
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 1.29s
+[2026-12-10 21:04:26] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.67s
+[2026-12-10 21:04:26] ✅ 测速成功: http://82.157.146.229:8900/play/738910838
+   速度: 7310.55KB/s | 数据量: 7.3KB | 总耗时: 1.86s
+[2026-12-10 21:04:26] ✅ 测速成功: http://go.kdsvip.top/ysp/tjws
+   速度: 333.98KB/s | 数据量: 0.3KB | 总耗时: 1.20s
+[2026-12-10 21:04:26] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.73s
+[2026-12-10 21:04:26] ✅ 测速成功: http://121.29.157.210:7788/961023778
+   速度: 644.53KB/s | 数据量: 0.6KB | 总耗时: 3.36s
+[2026-12-10 21:04:26] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIAMEN/G_XIAMEN.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.75s
+[2026-12-10 21:04:26] ✅ 测速成功: https://xykt-fix.github.io/Y77.m3u8
+   速度: 1623.05KB/s | 数据量: 1.6KB | 总耗时: 0.07s
+[2026-12-10 21:04:26] RTMP检测异常: rtmp://f13h.mine.nu/sat/tv771 | [Errno 2] No such file or directory: 'ffmpeg'
+[2026-12-10 21:04:26] RTMP检测异常: rtmp://f13h.mine.nu/sat/tv701 | [Errno 2] No such file or directory: 'ffmpeg'
+[2026-12-10 21:04:26] ✅ 测速成功: https://xykt-fix.github.io/play/a02g/index.m3u8
+   速度: 9159.18KB/s | 数据量: 9.2KB | 总耗时: 0.08s
+[2026-12-10 21:04:27] ✅ 测速成功: http://223.112.114.228:50080/newlive/live/hls/180/live.m3u8
+   速度: 232.42KB/s | 数据量: 0.2KB | 总耗时: 0.35s
+[2026-12-10 21:04:27] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 0.86s
+[2026-12-10 21:04:27] ✅ 测速成功: https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 0.32s
+[2026-12-10 21:04:27] ✅ 测速成功: https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+   速度: 567.38KB/s | 数据量: 0.6KB | 总耗时: 0.34s
+[2026-12-10 21:04:27] ✅ 测速成功: https://kbsworld-ott.akamaized.net/hls/live/2002341/kbsworld/master.m3u8
+   速度: 302.73KB/s | 数据量: 0.3KB | 总耗时: 0.21s
+[2026-12-10 21:04:27] ✅ 测速成功: https://dikcfc9915kp8.cloudfront.net/hls/1080p/playlist.m3u8
+   速度: 495.12KB/s | 数据量: 0.5KB | 总耗时: 0.45s
+[2026-12-10 21:04:27] ✅ 测速成功: https://kavencat01.kodview.com/live/hnntv.php?id=ssws
+   速度: 398.44KB/s | 数据量: 0.4KB | 总耗时: 4.35s
+[2026-12-10 21:04:27] ✅ 测速成功: http://go.kdsvip.top/ysp/xjws
+   速度: 329.10KB/s | 数据量: 0.3KB | 总耗时: 1.75s
+[2026-12-10 21:04:27] ✅ 测速成功: http://go.kdsvip.top/ysp/xzws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.46s
+[2026-12-10 21:04:27] ✅ 测速成功: https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+   速度: 537.11KB/s | 数据量: 0.5KB | 总耗时: 0.30s
+[2026-12-10 21:04:27] ✅ 测速成功: http://go.kdsvip.top/ysp/wnws
+   速度: 331.05KB/s | 数据量: 0.3KB | 总耗时: 1.13s
+[2026-12-10 21:04:27] ✅ 测速成功: http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+   速度: 802.73KB/s | 数据量: 0.8KB | 总耗时: 0.37s
+[2026-12-10 21:04:27] ✅ 测速成功: http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+   速度: 930.66KB/s | 数据量: 0.9KB | 总耗时: 1.24s
+[2026-12-10 21:04:28] ✅ 测速成功: https://188sp.711888.xyz/188/video.php
+   速度: 59763.66KB/s | 数据量: 30733.2KB | 总耗时: 1.91s
+[2026-12-10 21:04:31] ✅ 测速成功: http://115.29.208.41:29995/180000001001/32023031709181220216556910725802/1.m3u8
+   速度: 1608.40KB/s | 数据量: 1.6KB | 总耗时: 5.10s
