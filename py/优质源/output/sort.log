@@ -1,367 +1,151 @@
-测速日志 2026-12-25 06:29:35
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.152:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.152:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90733f3250>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.19:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.19:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732c4830>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.166:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.166:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907318c190>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.1:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.1:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f9073282650>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.225:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.225:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c950>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.114:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.114:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f9073282d70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.173:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.173:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a32f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.112:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.112:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ca70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.168:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.168:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ccb0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:46] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.85:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.85:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a2e70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.167:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.167:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a2f90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.217:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.217:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a39b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.215:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.215:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c5f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.250:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.250:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a3d10>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.252:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.252:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d910>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.245:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.245:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319cdd0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.179:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.179:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c170>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.244:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.244:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d130>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.71:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.71:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e210>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:49] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.237:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.237:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319dd90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.72:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.72:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d250>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.73:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.73:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d370>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.99:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.99:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319eb10>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.74:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.74:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d7f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.3:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.3:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319da30>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.130:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.130:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a3d10>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.176:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.176:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a32f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.177:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.177:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e330>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.242:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.242:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d910>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:52] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.128:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.128:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e8d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.244:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.244:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e7b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.223:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.223:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ec30>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.53:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.53:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ca70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.67:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.67:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e9f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.55:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.55:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319db50>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.57:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.57:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ed50>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.54:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.54:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a2f90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.56:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.56:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e0f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.104:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.104:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e690>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:55] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.105:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.105:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f2f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.117:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.117:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c710>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.141:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.141:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a2e70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.229:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.229:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c4d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.25:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.25:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319cef0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.140:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.140:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a39b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.251:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.251:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319cb90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.187:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.187:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ef90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.201:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.201:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d490>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.70:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.70:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c050>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:29:58] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.202:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.202:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f650>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.75:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.75:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319dfd0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.233:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.233:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e8d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.232:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.232:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e7b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.155:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.155:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d910>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.1:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.1:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c950>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.2:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.2:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319da30>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.213:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.213:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a39b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.214:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.214:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a3d10>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.33:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.33:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a32f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:01] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.34:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.34:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319eb10>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.253:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.253:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d250>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.254:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.254:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e210>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.206:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.206:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f770>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.207:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.207:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319fad0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.45:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.45:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319fd10>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.62:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.62:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ef90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.46:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.46:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ee70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.144:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.144:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c5f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.63:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.63:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319cb90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:04] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.158:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.158:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ed50>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.169:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.169:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319cef0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.163:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.163:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c4d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.170:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.170:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ccb0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.87:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.87:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e690>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.31:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.31:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f770>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.171:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.171:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e210>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.172:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.172:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f530>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.138:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.138:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f1d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.134:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.134:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f890>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:08] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.135:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.135:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f0b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.238:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.238:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ca70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.136:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.136:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319fbf0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.161:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.161:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e8d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.196:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.196:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f9b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.239:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.239:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e9f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.165:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.165:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319db50>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.194:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.194:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d7f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.121:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.121:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f410>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.9:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.9:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a39b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:11] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.174:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.174:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a2e70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.14:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.14:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e690>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.12:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.12:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ccb0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.15:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.15:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e7b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.6:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.6:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f770>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.10:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.10:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d370>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.16:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.16:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a32f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.7:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.7:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319eb10>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.5:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.5:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f890>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.11:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.11:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d250>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:14] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.8:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.8:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a2f90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.13:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.13:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d130>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.5:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.5:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319dfd0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.18:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.18:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f9072bb4170>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.33:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.33:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319da30>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.218:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.218:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ccb0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.92:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.92:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ed50>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.4:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.4:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319cb90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.151:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.151:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e7b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.141:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.141:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d370>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:17] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.182:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.182:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e690>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.131:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.131:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f2f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.219:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.219:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e9f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.142:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.142:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c4d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.103:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.103:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f530>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.124:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.124:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319fbf0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.128:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.128:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e210>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.215:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.215:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e330>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.221:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.221:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f650>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.229:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.229:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ee70>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:20] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.37:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.37:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f410>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.162:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.162:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319cef0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.214:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.214:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e8d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.104:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.104:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319c050>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.189:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.189:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f90732a3d10>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.111:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.111:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f1d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.36:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.36:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ed50>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.125:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.125:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e570>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.113:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.113:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319da30>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.40:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.40:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d130>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.222:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.222:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319dfd0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:23] ✅ 测速成功: http://183.223.157.123:85/tsfile/live/0010_1.m3u8?key=txiptv
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.37s
-[2026-12-25 06:30:24] ✅ 测速成功: http://49.70.189.165:60001/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-12-25 06:30:24] ✅ 测速成功: http://122.136.195.178:8085/hls/16/index.m3u8
+测速日志 2026-12-25 12:41:58
+[2026-12-25 12:42:05] ✅ 测速成功: http://122.136.195.178:8085/hls/1/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-12-25 12:42:05] ✅ 测速成功: http://122.136.195.178:8085/hls/17/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-12-25 12:42:06] ✅ 测速成功: http://122.136.195.178:8085/hls/8/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-12-25 12:42:06] ✅ 测速成功: http://122.136.195.178:8085/hls/10/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-12-25 12:42:06] ✅ 测速成功: http://36.110.54.118:866/hls/10/index.m3u8
+   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-12-25 12:42:06] ✅ 测速成功: http://122.136.195.178:8085/hls/9/index.m3u8
+   速度: 186.52KB/s | 数据量: 0.2KB | 总耗时: 0.45s
+[2026-12-25 12:42:06] ✅ 测速成功: http://49.70.189.165:60001/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.38s
+[2026-12-25 12:42:06] ✅ 测速成功: http://122.136.195.178:8085/hls/16/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.42s
+[2026-12-25 12:42:06] ✅ 测速成功: http://122.136.195.178:8085/hls/12/index.m3u8
    速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-12-25 06:30:24] ✅ 测速成功: http://27.129.145.110:4433/hls/16/index.m3u8
-   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.46s
-[2026-12-25 06:30:25] ✅ 测速成功: http://59.172.112.202:8000/hls/11/index.m3u8
-   速度: 215.82KB/s | 数据量: 0.2KB | 总耗时: 0.39s
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.180:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.180:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f770>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.122:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.122:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319f9b0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.221:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.221:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319cb90>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.228:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.228:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319ccb0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.0.199:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.0.199:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e690>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.200:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.200:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d7f0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.253.43.201:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.253.43.201:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e450>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.21:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.21:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319d6d0>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ❌ 测速失败: http://113.101.245.224:9988/udp/239.77.1.22:5146
-   错误: HTTPConnectionPool(host='113.101.245.224', port=9988): Max retries exceeded with url: /udp/239.77.1.22:5146 (Caused by ConnectTimeoutError(<HTTPConnection(host='113.101.245.224', port=9988) at 0x7f907319e570>, 'Connection to 113.101.245.224 timed out. (connect timeout=3.05)')) | 域名: 113.101.245.224
-[2026-12-25 06:30:26] ✅ 测速成功: http://192.187.124.34:81/live/dfws4k.m3u8
-   速度: 194.34KB/s | 数据量: 0.2KB | 总耗时: 0.20s
-[2026-12-25 06:30:26] ✅ 测速成功: http://49.70.189.165:60001/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 413.09KB/s | 数据量: 0.4KB | 总耗时: 0.37s
-[2026-12-25 06:30:26] ✅ 测速成功: http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0
+[2026-12-25 12:42:06] ✅ 测速成功: http://27.129.145.110:4433/hls/16/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.45s
+[2026-12-25 12:42:06] ✅ 测速成功: http://36.110.54.118:866/hls/17/index.m3u8
+   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.40s
+[2026-12-25 12:42:06] ✅ 测速成功: http://122.136.195.178:8085/hls/5/index.m3u8
+   速度: 183.59KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-12-25 12:42:06] ✅ 测速成功: http://221.7.49.226:50085/tsfile/live/0017_6.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.44s
+[2026-12-25 12:42:06] ✅ 测速成功: http://play.kankanlive.com/live/1698423397390920.m3u8
+   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 1.39s
+[2026-12-25 12:42:07] ✅ 测速成功: https://play.kankanlive.com/live/1698423272597921.m3u8
+   速度: 250.00KB/s | 数据量: 0.2KB | 总耗时: 1.59s
+[2026-12-25 12:42:07] ✅ 测速成功: http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.45s
+[2026-12-25 12:42:07] ✅ 测速成功: http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0
    速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.42s
-[2026-12-25 06:30:26] ✅ 测速成功: http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 0.43s
-[2026-12-25 06:30:26] ✅ 测速成功: http://27.129.145.110:4433/hls/14/index.m3u8
-   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-12-25 06:30:26] ✅ 测速成功: http://59.172.112.202:8000/hls/15/index.m3u8
-   速度: 215.82KB/s | 数据量: 0.2KB | 总耗时: 0.45s
-[2026-12-25 06:30:26] ✅ 测速成功: http://49.87.154.246:85/tsfile/live/0130_1.m3u8?key=txiptv
-   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s
-[2026-12-25 06:30:27] ✅ 测速成功: http://36.110.54.118:866/hls/14/index.m3u8
-   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.44s
-[2026-12-25 06:30:27] ✅ 测速成功: http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2019.53KB/s | 数据量: 2.0KB | 总耗时: 0.40s
-[2026-12-25 06:30:27] ✅ 测速成功: http://218.77.84.102:85/tsfile/live/145/2001_1.m3u8?key=txiptv
-   速度: 247.07KB/s | 数据量: 0.2KB | 总耗时: 0.41s
-[2026-12-25 06:30:27] ✅ 测速成功: http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-   速度: 225.59KB/s | 数据量: 0.2KB | 总耗时: 1.18s
-[2026-12-25 06:30:27] ✅ 测速成功: http://182.91.124.224:8801/tsfile/live/1063_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 646.48KB/s | 数据量: 0.6KB | 总耗时: 0.40s
-[2026-12-25 06:30:27] ✅ 测速成功: http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
+[2026-12-25 12:42:07] ✅ 测速成功: http://192.187.124.34:81/live/dfws4k.m3u8
+   速度: 198.24KB/s | 数据量: 0.2KB | 总耗时: 0.24s
+[2026-12-25 12:42:07] ✅ 测速成功: http://110.42.52.180:6688/live/live.php?token=D4Ny3ZeP&id=cctv2
+   速度: 1042.97KB/s | 数据量: 1.0KB | 总耗时: 1.83s
+[2026-12-25 12:42:07] ✅ 测速成功: http://110.42.52.180:6688/live/live.php?token=D4Ny3ZeP&id=cctv12
+   速度: 1046.88KB/s | 数据量: 1.0KB | 总耗时: 1.45s
+[2026-12-25 12:42:07] ✅ 测速成功: http://47.97.252.137:8088/daili/gefwq.m3u8?line=0
+   速度: 162.11KB/s | 数据量: 0.2KB | 总耗时: 1.04s
+[2026-12-25 12:42:07] ✅ 测速成功: http://47.97.252.137:8088/daili/dszn.m3u8?line=0
+   速度: 187.50KB/s | 数据量: 0.2KB | 总耗时: 1.03s
+[2026-12-25 12:42:07] ✅ 测速成功: http://27.129.145.110:4433/hls/26/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.43s
+[2026-12-25 12:42:07] ✅ 测速成功: http://124.228.160.201:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
    速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-12-25 06:30:27] ✅ 测速成功: http://play.kankanlive.com/live/1711956137852982.m3u8
-   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 1.31s
-[2026-12-25 06:30:28] ✅ 测速成功: http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-   速度: 225.59KB/s | 数据量: 0.2KB | 总耗时: 1.67s
-[2026-12-25 06:30:28] ✅ 测速成功: http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
-   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 0.76s
-[2026-12-25 06:30:28] ✅ 测速成功: http://180.113.167.105:60001/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.41s
-[2026-12-25 06:30:28] ✅ 测速成功: http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
-   速度: 398.44KB/s | 数据量: 0.4KB | 总耗时: 1.23s
-[2026-12-25 06:30:28] ✅ 测速成功: https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
-   速度: 398.44KB/s | 数据量: 0.4KB | 总耗时: 1.08s
-[2026-12-25 06:30:28] ✅ 测速成功: http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
-   速度: 2022.46KB/s | 数据量: 2.0KB | 总耗时: 0.41s
-[2026-12-25 06:30:28] ✅ 测速成功: http://110.80.17.38:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+[2026-12-25 12:42:07] ✅ 测速成功: http://36.110.54.118:866/hls/14/index.m3u8
+   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.39s
+[2026-12-25 12:42:07] ✅ 测速成功: http://47.97.252.137:8088/daili/ysjp.m3u8?line=0
+   速度: 187.50KB/s | 数据量: 0.2KB | 总耗时: 1.07s
+[2026-12-25 12:42:07] ✅ 测速成功: http://113.26.251.182:8009/hls/12/index.m3u8
+   速度: 235.35KB/s | 数据量: 0.2KB | 总耗时: 1.96s
+[2026-12-25 12:42:08] ✅ 测速成功: http://183.94.146.79:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 423.83KB/s | 数据量: 0.4KB | 总耗时: 2.50s
+[2026-12-25 12:42:08] ✅ 测速成功: http://124.228.160.201:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.38s
+[2026-12-25 12:42:08] ✅ 测速成功: http://27.129.145.110:4433/hls/28/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.45s
+[2026-12-25 12:42:08] ✅ 测速成功: http://124.228.160.201:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.39s
+[2026-12-25 12:42:08] ✅ 测速成功: http://59.172.112.202:8000/hls/21/index.m3u8
+   速度: 215.82KB/s | 数据量: 0.2KB | 总耗时: 0.44s
+[2026-12-25 12:42:08] ✅ 测速成功: http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+   速度: 225.59KB/s | 数据量: 0.2KB | 总耗时: 1.21s
+[2026-12-25 12:42:08] ✅ 测速成功: http://by4.nty.tv189.cn/live/tm-xpcqws-4000k.m3u8
+   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 0.69s
+[2026-12-25 12:42:08] ✅ 测速成功: http://124.228.160.201:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
    速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.40s
-[2026-12-25 06:30:28] ✅ 测速成功: http://123.207.224.130:123/hainan/hainan.php?id=hnws
-   速度: 1290.04KB/s | 数据量: 1.3KB | 总耗时: 1.96s
-[2026-12-25 06:30:28] RTMP检测异常: rtmp://f13h.mine.nu/sat/tv771 | [Errno 2] No such file or directory: 'ffmpeg'
-[2026-12-25 06:30:28] RTMP检测异常: rtmp://f13h.mine.nu/sat/tv701 | [Errno 2] No such file or directory: 'ffmpeg'
-[2026-12-25 06:30:28] ✅ 测速成功: http://123.207.224.130:123/hainan/hainan.php?id=ssws
-   速度: 398.44KB/s | 数据量: 0.4KB | 总耗时: 1.37s
-[2026-12-25 06:30:28] ✅ 测速成功: https://xykt-fix.github.io/Y77.m3u8
-   速度: 1623.05KB/s | 数据量: 1.6KB | 总耗时: 0.09s
-[2026-12-25 06:30:28] ✅ 测速成功: https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
-   速度: 147.46KB/s | 数据量: 0.1KB | 总耗时: 1.34s
-[2026-12-25 06:30:29] ✅ 测速成功: https://xykt-fix.github.io/play/a02g/index.m3u8
-   速度: 9159.18KB/s | 数据量: 9.2KB | 总耗时: 0.12s
-[2026-12-25 06:30:29] ✅ 测速成功: http://221.7.49.226:50085/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+[2026-12-25 12:42:08] ✅ 测速成功: http://119.62.24.75:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2018.55KB/s | 数据量: 2.0KB | 总耗时: 0.39s
+[2026-12-25 12:42:09] ✅ 测速成功: http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+   速度: 225.59KB/s | 数据量: 0.2KB | 总耗时: 1.64s
+[2026-12-25 12:42:09] ✅ 测速成功: http://182.91.124.224:8801/tsfile/live/1063_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 646.48KB/s | 数据量: 0.6KB | 总耗时: 0.40s
+[2026-12-25 12:42:09] ✅ 测速成功: https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
+   速度: 189.45KB/s | 数据量: 0.2KB | 总耗时: 1.21s
+[2026-12-25 12:42:10] ✅ 测速成功: http://218.77.84.102:85/tsfile/live/145/2001_1.m3u8?key=txiptv
+   速度: 243.16KB/s | 数据量: 0.2KB | 总耗时: 1.44s
+[2026-12-25 12:42:10] ✅ 测速成功: http://49.87.154.246:85/tsfile/live/0116_1.m3u8?key=txiptv
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.42s
+[2026-12-25 12:42:10] ✅ 测速成功: http://play.kankanlive.com/live/1711956137852982.m3u8
+   速度: 249.02KB/s | 数据量: 0.2KB | 总耗时: 2.78s
+[2026-12-25 12:42:10] ✅ 测速成功: http://123.207.224.130:123/hainan/hainan.php?id=hnws
+   速度: 1290.04KB/s | 数据量: 1.3KB | 总耗时: 1.68s
+[2026-12-25 12:42:10] ✅ 测速成功: http://27.129.145.110:4433/hls/33/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 1.01s
+[2026-12-25 12:42:10] ✅ 测速成功: http://180.113.167.105:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.43s
+[2026-12-25 12:42:10] ✅ 测速成功: http://221.7.49.226:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
    速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.43s
-[2026-12-25 06:30:29] ✅ 测速成功: https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
-   速度: 567.38KB/s | 数据量: 0.6KB | 总耗时: 0.06s
-[2026-12-25 06:30:29] ✅ 测速成功: https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 0.20s
-[2026-12-25 06:30:29] ✅ 测速成功: https://kbsworld-ott.akamaized.net/hls/live/2002341/kbsworld/master.m3u8
-   速度: 302.73KB/s | 数据量: 0.3KB | 总耗时: 0.21s
-[2026-12-25 06:30:29] ✅ 测速成功: https://dikcfc9915kp8.cloudfront.net/hls/1080p/playlist.m3u8
-   速度: 495.12KB/s | 数据量: 0.5KB | 总耗时: 0.33s
-[2026-12-25 06:30:29] ✅ 测速成功: https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-   速度: 537.11KB/s | 数据量: 0.5KB | 总耗时: 0.26s
-[2026-12-25 06:30:29] ✅ 测速成功: http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-   速度: 802.73KB/s | 数据量: 0.8KB | 总耗时: 0.35s
-[2026-12-25 06:30:30] ✅ 测速成功: https://188sp.711888.xyz/188/video.php
-   速度: 104209.49KB/s | 数据量: 31861.6KB | 总耗时: 1.37s
-[2026-12-25 06:30:30] ✅ 测速成功: http://123.207.224.130:123/jilin/jilin.php?id=ybws
-   速度: 399.41KB/s | 数据量: 0.4KB | 总耗时: 2.29s
-[2026-12-25 06:30:31] ✅ 测速成功: http://139.213.240.6:4203/rtp/239.0.3.5:5670
-   速度: 859.27KB/s | 数据量: 5120.0KB | 总耗时: 6.46s
-[2026-12-25 06:30:33] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
-   速度: 2351.13KB/s | 数据量: 12288.0KB | 总耗时: 6.87s
-[2026-12-25 06:30:33] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
-   速度: 2344.47KB/s | 数据量: 12288.0KB | 总耗时: 6.88s
+[2026-12-25 12:42:10] ✅ 测速成功: http://gd.109926.xyz:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 2.14s
+[2026-12-25 12:42:10] ✅ 测速成功: http://112.92.129.96:9898/hls/59/index.m3u8
+   速度: 246.09KB/s | 数据量: 0.2KB | 总耗时: 0.39s
+[2026-12-25 12:42:11] ✅ 测速成功: http://by4.nty.tv189.cn/live/tm-yssxws-4000k.m3u8
+   速度: 443.36KB/s | 数据量: 0.4KB | 总耗时: 0.68s
+[2026-12-25 12:42:11] ❌ 测速失败: http://plzysm.cn:5140/%E5%8D%AB%E8%A7%86/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF
+   错误: HTTPConnectionPool(host='plzysm.cn', port=5140): Max retries exceeded with url: /%E5%8D%AB%E8%A7%86/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF (Caused by ConnectTimeoutError(<HTTPConnection(host='plzysm.cn', port=5140) at 0x7f46eaec3d10>, 'Connection to plzysm.cn timed out. (connect timeout=3.05)')) | 域名: plzysm.cn
+[2026-12-25 12:42:11] ✅ 测速成功: http://27.129.145.110:4433/hls/29/index.m3u8
+   速度: 165.04KB/s | 数据量: 0.2KB | 总耗时: 0.45s
+[2026-12-25 12:42:11] ✅ 测速成功: http://180.113.167.105:60001/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 417.97KB/s | 数据量: 0.4KB | 总耗时: 0.37s
+[2026-12-25 12:42:12] ✅ 测速成功: http://119.62.24.75:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
+   速度: 2022.46KB/s | 数据量: 2.0KB | 总耗时: 0.39s
+[2026-12-25 12:42:12] ✅ 测速成功: http://110.80.17.38:9999/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-12-25 12:42:12] ✅ 测速成功: https://newcntv.qcloudcdn.com/asp/hls/main/0303000a/3/default/5f03d9f1684241f696b25a19ffc44145/main.m3u8
+   速度: 147.46KB/s | 数据量: 0.1KB | 总耗时: 1.40s
+[2026-12-25 12:42:12] ✅ 测速成功: http://221.7.49.226:50085/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 0.41s
+[2026-12-25 12:42:13] ✅ 测速成功: http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
+   速度: 398.44KB/s | 数据量: 0.4KB | 总耗时: 3.07s
+[2026-12-25 12:42:13] ✅ 测速成功: https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
+   速度: 418.95KB/s | 数据量: 0.4KB | 总耗时: 1.20s
+[2026-12-25 12:42:13] RTMP检测异常: rtmp://f13h.mine.nu/sat/tv771 | [Errno 2] No such file or directory: 'ffmpeg'
+[2026-12-25 12:42:13] RTMP检测异常: rtmp://f13h.mine.nu/sat/tv701 | [Errno 2] No such file or directory: 'ffmpeg'
+[2026-12-25 12:42:13] ✅ 测速成功: http://123.207.224.130:123/hainan/hainan.php?id=ssws
+   速度: 398.44KB/s | 数据量: 0.4KB | 总耗时: 2.94s
+[2026-12-25 12:42:13] ✅ 测速成功: https://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
+   速度: 398.44KB/s | 数据量: 0.4KB | 总耗时: 2.96s
+[2026-12-25 12:42:13] ✅ 测速成功: https://xykt-fix.github.io/Y77.m3u8
+   速度: 1623.05KB/s | 数据量: 1.6KB | 总耗时: 0.15s
+[2026-12-25 12:42:13] ✅ 测速成功: https://xykt-fix.github.io/play/a02g/index.m3u8
+   速度: 9159.18KB/s | 数据量: 9.2KB | 总耗时: 0.11s
+[2026-12-25 12:42:13] ✅ 测速成功: https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+   速度: 567.38KB/s | 数据量: 0.6KB | 总耗时: 0.18s
+[2026-12-25 12:42:13] ✅ 测速成功: https://kbsworld-ott.akamaized.net/hls/live/2002341/kbsworld/master.m3u8
+   速度: 304.69KB/s | 数据量: 0.3KB | 总耗时: 0.18s
+[2026-12-25 12:42:13] ✅ 测速成功: http://gd.109926.xyz:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+   速度: 428.71KB/s | 数据量: 0.4KB | 总耗时: 3.04s
+[2026-12-25 12:42:13] ✅ 测速成功: https://dikcfc9915kp8.cloudfront.net/hls/1080p/playlist.m3u8
+   速度: 495.12KB/s | 数据量: 0.5KB | 总耗时: 0.39s
+[2026-12-25 12:42:13] ✅ 测速成功: http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+   速度: 802.73KB/s | 数据量: 0.8KB | 总耗时: 0.28s
+[2026-12-25 12:42:13] ✅ 测速成功: http://123.207.224.130:123/jilin/jilin.php?id=ybws
+   速度: 472.66KB/s | 数据量: 0.5KB | 总耗时: 1.62s
+[2026-12-25 12:42:14] ✅ 测速成功: https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+   速度: 537.11KB/s | 数据量: 0.5KB | 总耗时: 0.42s
+[2026-12-25 12:42:14] ✅ 测速成功: https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+   速度: 271.48KB/s | 数据量: 0.3KB | 总耗时: 0.80s
+[2026-12-25 12:42:14] ✅ 测速成功: http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
+   速度: 162.03KB/s | 数据量: 1024.0KB | 总耗时: 6.71s
+[2026-12-25 12:42:14] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
+   速度: 2352.08KB/s | 数据量: 12288.0KB | 总耗时: 6.98s
+[2026-12-25 12:42:15] ✅ 测速成功: http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
+   速度: 2317.43KB/s | 数据量: 12288.0KB | 总耗时: 6.95s
+[2026-12-25 12:42:19] ✅ 测速成功: https://188sp.711888.xyz/188/video.php
+   速度: 2666.51KB/s | 数据量: 14336.0KB | 总耗时: 6.43s
